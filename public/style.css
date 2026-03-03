@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f4f4f9;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.filters {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+select,
+input {
+  padding: 5px;
+}
+
+button {
+  margin-bottom: 15px;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #f0f0f0;
+}
+
+tr.sem-mudancas {
+  background: #e6f7ff;
+}
+
+tr.traducao-valida {
+  background: #e6ffe6;
+}
+
+tr.traducao-invalida {
+  background: #ffe6e6;
+}
+
+.edit-btn {
+  cursor: pointer;
+  color: #007bff;
+}
+
+.save-btn,
+.replace-btn,
+.translate-btn {
+  cursor: pointer;
+  color: #28a745;
+}

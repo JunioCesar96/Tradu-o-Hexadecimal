@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Editor de Traduções</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="resultado-procurar"></div>
+  <br><br>
+  <div id="web-console"
+    style="width:100%; height:100px; overflow-y:auto; background:#f0f0f0; border:1px solid #ccc; padding:5px; margin-bottom:10px;">
+  </div>
+  <h1>Editor de Traduções</h1>
+
+  <div class="filters">
+    <label>
+      Status:
+      <select id="filter-status">
+        <option value="todos">Todos</option>
+        <option value="sem-mudancas">Sem mudanças</option>
+        <option value="traducao-valida">Tradução válida</option>
+        <option value="traducao-invalida">Tradução inválida</option>
+      </select>
+    </label>
+
+    <label>
+      Offset:
+      <select id="filter-offset">
+        <option value="todos">Todos</option>
+      </select>
+      ou <input type="number" id="search-offset" placeholder="Digite offset">
+    </label>
+
+    <label>
+      Texto:
+      <select id="filter-text">
+        <option value="todos">Todos</option>
+      </select>
+      ou <input type="text" id="search-text" placeholder="Digite texto">
+    </label>
+  </div>
+
+  <button id="bulk-edit-btn">✍️ Edição em Massa</button>
+
+  <div id="bulk-edit-panel"
+    style="display:none; margin-top:20px; padding:10px; border:1px solid #ccc; background:#fafafa;">
+    <h3>Edição em Massa</h3>
+    <label>
+      Texto atual:
+      <input type="text" id="bulk-old" placeholder="Texto que deseja substituir">
+    </label>
+    <br><br>
+    <label>
+      Novo texto:
+      <input type="text" id="bulk-new" placeholder="Novo texto">
+    </label>
+    <br><br>
+    <button id="bulk-apply-btn">🔄 Aplicar Alterações</button>
+  </div>
+
+
+  <button id="extract-btn">🐍 Extrair do Blob (Python)</button>
+  <button id="sync-btn">🔄 Sincronizar JSONs</button>
+  <br>
+  <button id="save-btn">💾 Salvar Alterações</button>
+  <button id="generate-blob-btn">🐍 Gerar Blob (Python)</button>
+  <br>
+  <button id="translate-all-btn">🐍 Traduzir toda a tabela (Python)</button>
+  <br>
+  <button id="btn-procurar-texto-blob">🔍 Procurar no Blob</button>
+  <button id="btn-procurar-imhex">🧪 Procurar com ImHex</button>
+  <br>
+  <button id="btn-abrir-jogo">Abrir Jogo</button>
+  <br><br>
+
+
+  <table id="translation-table">
+    <thead>
+      <tr>
+        <div id="blob-result"></div>
+      </tr>
+      <tr>
+        <th>Status</th>
+        <th>Offset</th>
+        <th>Length</th>
+        <th>Texto Original</th>
+        <th>Tradução</th>
+        <th>Length_T</th>
+        <th>Editar</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>

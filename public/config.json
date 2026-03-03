@@ -1,0 +1,31 @@
+{
+  "profile": "fr_FR",
+  "en_US": {
+    "base_lang_translation": "en",
+    "translation_lang": "pt",
+    "input_blob": "public/en-US.blob",
+    "diff_output_json": "public/blob_diff_to_json_en-US.json",
+    "translation_json": "public/game_strings_just_changes_en-US.json",
+    "translated_blob_output": "public/game_pt-br_en-US.blob",
+    "string_output_json": "public/game_strings_en-US.json",
+    "translated_strings_json": "public/game_strings_pt-br_en-US.json",
+    "just_changes_output_json": "public/game_strings_just_changes_en-US.json",
+    "compressed_output_blob": "en-US.blob.gz",
+    "substituir_texto_blob_data" : "public/substituir_texto_blob_data_en-US.json",
+    "save_path" : "C:/Program Files (x86)/Steam/steamapps/common/Arkheron Playtest/Torch_Data/localization"
+  },
+  "fr_FR": {
+    "base_lang_translation": "fr",
+    "translation_lang": "pt",
+    "input_blob": "public/fr-FR.blob",
+    "diff_output_json": "public/blob_diff_to_json_fr-FR.json",
+    "translation_json": "public/game_strings_just_changes_fr-FR.json",
+    "translated_blob_output": "public/game_pt-br_fr-FR.blob",
+    "string_output_json": "public/game_strings_fr-FR.json",
+    "translated_strings_json": "public/game_strings_pt-br_fr-FR.json",
+    "just_changes_output_json": "public/game_strings_just_changes_fr-FR.json",
+    "compressed_output_blob": "en-US.blob.gz",
+    "substituir_texto_blob_data" : "public/substituir_texto_blob_data_fr-FR.json",
+    "save_path" : "C:/Program Files (x86)/Steam/steamapps/common/Arkheron Playtest/Torch_Data/localization"
+  }
+}

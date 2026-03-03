@@ -1,0 +1,4744 @@
+[
+  {
+    "offset": 260,
+    "length": 13,
+    "text": "Guildas Ñ Enc",
+    "raw": "Guildas Ñ Enc"
+  },
+  {
+    "offset": 850,
+    "length": 15,
+    "text": "Anlóg. Dir. Esq",
+    "raw": "Anlóg. Dir. Esq"
+  },
+  {
+    "offset": 1527,
+    "length": 24,
+    "text": "Aguardando conf. do time",
+    "raw": "Aguardando conf. do time"
+  },
+  {
+    "offset": 1671,
+    "length": 11,
+    "text": "Culpa Pte 2",
+    "raw": "Culpa Pte 2"
+  },
+  {
+    "offset": 1786,
+    "length": 23,
+    "text": "Dardos de Dav teleguiam",
+    "raw": "Dardos de Dav teleguiam"
+  },
+  {
+    "offset": 1845,
+    "length": 26,
+    "text": "Teste de aviso do tutorial",
+    "raw": "Teste de aviso do tutorial"
+  },
+  {
+    "offset": 2033,
+    "length": 15,
+    "text": "Sair Fenda Mem.",
+    "raw": "Sair Fenda Mem."
+  },
+  {
+    "offset": 2100,
+    "length": 17,
+    "text": "Roda Mouse Horiz.",
+    "raw": "Roda Mouse Horiz."
+  },
+  {
+    "offset": 2165,
+    "length": 27,
+    "text": "Teleporta seu time até você",
+    "raw": "Teleporta seu time até você"
+  },
+  {
+    "offset": 2330,
+    "length": 24,
+    "text": "Missão Quebrar Atorment.",
+    "raw": "Missão Quebrar Atorment."
+  },
+  {
+    "offset": 2557,
+    "length": 18,
+    "text": "Sala Luta Monstros",
+    "raw": "Sala Luta Monstros"
+  },
+  {
+    "offset": 2847,
+    "length": 24,
+    "text": "Arm. Sumiço Thorn (Nv 3)",
+    "raw": "Arm. Sumiço Thorn (Nv 3)"
+  },
+  {
+    "offset": 3525,
+    "length": 17,
+    "text": "Anlóg. Esq. Vert.",
+    "raw": "Anlóg. Esq. Vert."
+  },
+  {
+    "offset": 3902,
+    "length": 29,
+    "text": "Arm. Bomba Fumaça Ring (Nv 2)",
+    "raw": "Arm. Bomba Fumaça Ring (Nv 2)"
+  },
+  {
+    "offset": 4070,
+    "length": 13,
+    "text": "+5 de carisma",
+    "raw": "+5 de carisma"
+  },
+  {
+    "offset": 4170,
+    "length": 27,
+    "text": "Portal p/ Área Batalha Mons",
+    "raw": "Portal p/ Área Batalha Mons"
+  },
+  {
+    "offset": 5207,
+    "length": 18,
+    "text": "(9) Coroa de Vaton",
+    "raw": "(9) Coroa de Vaton"
+  },
+  {
+    "offset": 5385,
+    "length": 29,
+    "text": "Amul. Proteção de Maul (Nv 2)",
+    "raw": "Amul. Proteção de Maul (Nv 2)"
+  },
+  {
+    "offset": 5968,
+    "length": 27,
+    "text": "Portal da Área Batalha Mons",
+    "raw": "Portal da Área Batalha Mons"
+  },
+  {
+    "offset": 7336,
+    "length": 28,
+    "text": "Falha ao iniciar a partida.",
+    "raw": "Failed to start matchmaking."
+  },
+  {
+    "offset": 7779,
+    "length": 12,
+    "text": "Hab. de Arma",
+    "raw": "Hab. de Arma"
+  },
+  {
+    "offset": 8124,
+    "length": 20,
+    "text": "Escuro da Floresta",
+    "raw": "O Escuro da Floresta"
+  },
+  {
+    "offset": 8178,
+    "length": 17,
+    "text": "Grande Pal. Oeste",
+    "raw": "Grande Pal. Oeste"
+  },
+  {
+    "offset": 8423,
+    "length": 21,
+    "text": "Reduza sua velocidade",
+    "raw": "Reduza sua velocidade"
+  },
+  {
+    "offset": 8489,
+    "length": 23,
+    "text": "Amul. Sofrimento Odessa",
+    "raw": "Amul. Sofrimento Odessa"
+  },
+  {
+    "offset": 8703,
+    "length": 17,
+    "text": "Um combo de socos",
+    "raw": "Um combo de socos"
+  },
+  {
+    "offset": 8783,
+    "length": 20,
+    "text": "Baú Arma Destruidora",
+    "raw": "Baú Arma Destruidora"
+  },
+  {
+    "offset": 9409,
+    "length": 31,
+    "text": "Abre um portal para uma memória",
+    "raw": "Abre um portal para uma memória"
+  },
+  {
+    "offset": 9788,
+    "length": 37,
+    "text": "Regenera 12 de vida/s fora de combate",
+    "raw": "Regenera 12 de vida/s fora de combate"
+  },
+  {
+    "offset": 10226,
+    "length": 19,
+    "text": "70% redução de dano",
+    "raw": "70% redução de dano"
+  },
+  {
+    "offset": 10548,
+    "length": 25,
+    "text": "Recarga reduzida para 12s",
+    "raw": "Recarga reduzida para 12s"
+  },
+  {
+    "offset": 10941,
+    "length": 16,
+    "text": "Reduz muito dano",
+    "raw": "Reduz muito dano"
+  },
+  {
+    "offset": 11535,
+    "length": 80,
+    "text": "Galvanizado: Fort. e Vida Regeneram se não recebeu ou causou dano nos últimos 3s",
+    "raw": "Galvanizado: Fort. e Vida Regeneram se não recebeu ou causou dano nos últimos 3s"
+  },
+  {
+    "offset": 11892,
+    "length": 12,
+    "text": "Red. de Dano",
+    "raw": "Red. de Dano"
+  },
+  {
+    "offset": 12104,
+    "length": 24,
+    "text": "Missão Quebrar Atorment.",
+    "raw": "Missão Quebrar Atorment."
+  },
+  {
+    "offset": 12183,
+    "length": 20,
+    "text": "Saquear Sala Tesouro",
+    "raw": "Saquear Sala Tesouro"
+  },
+  {
+    "offset": 12366,
+    "length": 19,
+    "text": "PREPARE-SE P/ LUTA!",
+    "raw": "PREPARE-SE P/ LUTA!"
+  },
+  {
+    "offset": 12441,
+    "length": 34,
+    "text": "Vire fantasma e ganhe vel. de mov.",
+    "raw": "Vire fantasma e ganhe vel. de mov."
+  },
+  {
+    "offset": 12989,
+    "length": 42,
+    "text": "Reação em Cadeia salta até 10x entre alvos",
+    "raw": "Reação em Cadeia salta até 10x entre alvos"
+  },
+  {
+    "offset": 13165,
+    "length": 73,
+    "text": "s a Destroyer nearby. They will hunt you and are invulnerable to damage.",
+    "raw": "s a Destroyer nearby. They will hunt you and are invulnerable to damage."
+  },
+  {
+    "offset": 13518,
+    "length": 17,
+    "text": "Buff Amul. Odessa",
+    "raw": "Buff Amul. Odessa"
+  },
+  {
+    "offset": 13711,
+    "length": 27,
+    "text": "Espada Carga de Maul (Nv 3)",
+    "raw": "Espada Carga de Maul (Nv 3)"
+  },
+  {
+    "offset": 13790,
+    "length": 17,
+    "text": "Auto Ganho Contr.",
+    "raw": "Auto Ganho Contr."
+  },
+  {
+    "offset": 14179,
+    "length": 28,
+    "text": "Ache este item para melhorar",
+    "raw": "Ache este item para melhorar"
+  },
+  {
+    "offset": 15179,
+    "length": 24,
+    "text": "Achar isto gerará um baú",
+    "raw": "Achar isto gerará um baú"
+  },
+  {
+    "offset": 15255,
+    "length": 24,
+    "text": "Aumente sua vel. de mov.",
+    "raw": "Aumente sua vel. de mov."
+  },
+  {
+    "offset": 15443,
+    "length": 66,
+    "text": "Pule na sua foice p/ evitar dano e ao descer dê um golpe esmagador",
+    "raw": "Pule na sua foice p/ evitar dano e ao descer dê um golpe esmagador"
+  },
+  {
+    "offset": 15930,
+    "length": 44,
+    "text": "Ileso: 20% Dano Bônus quando tiver Fortitude",
+    "raw": "Ileso: 20% Dano Bônus quando tiver Fortitude"
+  },
+  {
+    "offset": 16111,
+    "length": 21,
+    "text": "Reduza sua velocidade",
+    "raw": "Reduza sua velocidade"
+  },
+  {
+    "offset": 16239,
+    "length": 16,
+    "text": "Amul. Vel. Bônus",
+    "raw": "Amul. Vel. Bônus"
+  },
+  {
+    "offset": 16306,
+    "length": 31,
+    "text": "Adquira para receber recompensa",
+    "raw": "Adquira para receber recompensa"
+  },
+  {
+    "offset": 17194,
+    "length": 20,
+    "text": "Saquear Sala Tesouro",
+    "raw": "Saquear Sala Tesouro"
+  },
+  {
+    "offset": 17576,
+    "length": 17,
+    "text": "Anlóg. Esq. Vert.",
+    "raw": "Anlóg. Esq. Vert."
+  },
+  {
+    "offset": 18001,
+    "length": 28,
+    "text": "Amul. Sofrimento Odessa Nv 3",
+    "raw": "Amul. Sofrimento Odessa Nv 3"
+  },
+  {
+    "offset": 18574,
+    "length": 12,
+    "text": "FPS Alvo DRS",
+    "raw": "FPS Alvo DRS"
+  },
+  {
+    "offset": 18643,
+    "length": 13,
+    "text": "Praça da Vila",
+    "raw": "Praça da Vila"
+  },
+  {
+    "offset": 19067,
+    "length": 25,
+    "text": "Recarga reduzida para 10s",
+    "raw": "Recarga reduzida para 10s"
+  },
+  {
+    "offset": 19631,
+    "length": 12,
+    "text": "Info do Item",
+    "raw": "Info do Item"
+  },
+  {
+    "offset": 20673,
+    "length": 17,
+    "text": "Ped. Amizade Env.",
+    "raw": "Ped. Amizade Env."
+  },
+  {
+    "offset": 20813,
+    "length": 112,
+    "text": "Problema se comunicar com o servidor. Reinicie o cliente e você deve ser solicitado a se juntar à partida.",
+    "raw": "Problem communicating with the server. Please restart the client and you should be prompted to rejoin the match."
+  },
+  {
+    "offset": 21318,
+    "length": 23,
+    "text": "Teleport p/ Corte Vert.",
+    "raw": "Teleport p/ Corte Vert."
+  },
+  {
+    "offset": 21508,
+    "length": 29,
+    "text": "Coroa Ancestral Tsu'bo (Nv 2)",
+    "raw": "Coroa Ancestral Tsu'bo (Nv 2)"
+  },
+  {
+    "offset": 22037,
+    "length": 26,
+    "text": "(6) Coroa de Karriv (Nv 2)",
+    "raw": "(6) Coroa de Karriv (Nv 2)"
+  },
+  {
+    "offset": 22679,
+    "length": 17,
+    "text": "Malha Fina Brutal",
+    "raw": "Malha Fina Brutal"
+  },
+  {
+    "offset": 22758,
+    "length": 22,
+    "text": "Recarga reduzida p/ 12",
+    "raw": "Recarga reduzida p/ 12"
+  },
+  {
+    "offset": 22817,
+    "length": 16,
+    "text": "Amul. Vamp. Nv 1",
+    "raw": "Amul. Vamp. Nv 1"
+  },
+  {
+    "offset": 22919,
+    "length": 25,
+    "text": "Recarga reduzida para 12s",
+    "raw": "Recarga reduzida para 12s"
+  },
+  {
+    "offset": 23215,
+    "length": 38,
+    "text": "Sem Armad. = 70%+ | Vida Baixa = 100%+",
+    "raw": "Sem Armad. = 70%+ | Vida Baixa = 100%+"
+  },
+  {
+    "offset": 23353,
+    "length": 25,
+    "text": "Recarga reduzida para 12s",
+    "raw": "Recarga reduzida para 12s"
+  },
+  {
+    "offset": 23428,
+    "length": 49,
+    "text": "Joga shurikens que diminuem a velocidade inimigo.",
+    "raw": "Throw two merged shurikens that slow your target."
+  },
+  {
+    "offset": 23592,
+    "length": 15,
+    "text": "Anlóg. Dir. Esq",
+    "raw": "Anlóg. Dir. Esq"
+  },
+  {
+    "offset": 23669,
+    "length": 28,
+    "text": "(10) Orbe de Grimwold (Nv 3)",
+    "raw": "(10) Orbe de Grimwold (Nv 3)"
+  },
+  {
+    "offset": 23773,
+    "length": 25,
+    "text": "(7) Joia de Leodin (Nv 3)",
+    "raw": "(7) Joia de Leodin (Nv 3)"
+  },
+  {
+    "offset": 23987,
+    "length": 16,
+    "text": "Aperto de Mão K.",
+    "raw": "Aperto de Mão K."
+  },
+  {
+    "offset": 24052,
+    "length": 17,
+    "text": "Segure p/ Iniciar",
+    "raw": "Segure p/ Iniciar"
+  },
+  {
+    "offset": 24125,
+    "length": 25,
+    "text": "(7) Joia de Leodin (Nv 3)",
+    "raw": "(7) Joia de Leodin (Nv 3)"
+  },
+  {
+    "offset": 24206,
+    "length": 17,
+    "text": "Buff Amul. Odessa",
+    "raw": "Buff Amul. Odessa"
+  },
+  {
+    "offset": 24274,
+    "length": 21,
+    "text": "Jardineiro Sup. Pte 5",
+    "raw": "Jardineiro Sup. Pte 5"
+  },
+  {
+    "offset": 24732,
+    "length": 23,
+    "text": "Sair da Sala Luta Mons.",
+    "raw": "Sair da Sala Luta Mons."
+  },
+  {
+    "offset": 24868,
+    "length": 38,
+    "text": "Resetar estes atalhos para os padrões?",
+    "raw": "Resetar estes atalhos para os padrões?"
+  },
+  {
+    "offset": 25346,
+    "length": 25,
+    "text": "Entrar na Sala Luta Mons.",
+    "raw": "Entrar na Sala Luta Mons."
+  },
+  {
+    "offset": 25564,
+    "length": 25,
+    "text": "Definição de Eterno Pte 2",
+    "raw": "Definição de Eterno Pte 2"
+  },
+  {
+    "offset": 25648,
+    "length": 24,
+    "text": "(7)Joia de Leodin (Nv 2)",
+    "raw": "(7)Joia de Leodin (Nv 2)"
+  },
+  {
+    "offset": 26189,
+    "length": 22,
+    "text": "Portal p/ Lobby Treino",
+    "raw": "Portal p/ Lobby Treino"
+  },
+  {
+    "offset": 26309,
+    "length": 31,
+    "text": "Abre um portal para uma memória",
+    "raw": "Abre um portal para uma memória"
+  },
+  {
+    "offset": 26824,
+    "length": 25,
+    "text": "(3) Coroa de Edani (Nv 3)",
+    "raw": "(3) Coroa de Edani (Nv 3)"
+  },
+  {
+    "offset": 27147,
+    "length": 28,
+    "text": "Portal p/ sair da Fenda Mem.",
+    "raw": "Portal p/ sair da Fenda Mem."
+  },
+  {
+    "offset": 27231,
+    "length": 22,
+    "text": "Predef. Esquema Contr.",
+    "raw": "Predef. Esquema Contr."
+  },
+  {
+    "offset": 27423,
+    "length": 28,
+    "text": "Portal p/ sair da Fenda Mem.",
+    "raw": "Portal p/ sair da Fenda Mem."
+  },
+  {
+    "offset": 27506,
+    "length": 29,
+    "text": "Ache este item para melhorar!",
+    "raw": "Ache este item para melhorar!"
+  },
+  {
+    "offset": 27582,
+    "length": 13,
+    "text": "+5 de carisma",
+    "raw": "+5 de carisma"
+  },
+  {
+    "offset": 27704,
+    "length": 17,
+    "text": "Roda Coms. Slot 8",
+    "raw": "Roda Coms. Slot 8"
+  },
+  {
+    "offset": 28041,
+    "length": 25,
+    "text": "(7) Joia de Leodin (Nv 2)",
+    "raw": "(7) Joia de Leodin (Nv 2)"
+  },
+  {
+    "offset": 28616,
+    "length": 47,
+    "text": "Golpe final de Espanc. Alegre tem AdE aumentada",
+    "raw": "Golpe final de Espanc. Alegre tem AdE aumentada"
+  },
+  {
+    "offset": 28749,
+    "length": 11,
+    "text": "Culpa Pte 3",
+    "raw": "Culpa Pte 3"
+  },
+  {
+    "offset": 28800,
+    "length": 11,
+    "text": "Culpa Pte 6",
+    "raw": "Culpa Pte 6"
+  },
+  {
+    "offset": 28993,
+    "length": 15,
+    "text": "Anlóg. Dir. Esq",
+    "raw": "Anlóg. Dir. Esq"
+  },
+  {
+    "offset": 29133,
+    "length": 12,
+    "text": "Cortar o Rio",
+    "raw": "Cortar o Rio"
+  },
+  {
+    "offset": 29314,
+    "length": 25,
+    "text": "(4) Coroa de Ravah (Nv 3)",
+    "raw": "(4) Coroa de Ravah (Nv 3)"
+  },
+  {
+    "offset": 30312,
+    "length": 25,
+    "text": "(2) Joia de Irenna (Nv 3)",
+    "raw": "(2) Joia de Irenna (Nv 3)"
+  },
+  {
+    "offset": 31044,
+    "length": 18,
+    "text": "Cripta Fam. Nahdyn",
+    "raw": "Cripta Fam. Nahdyn"
+  },
+  {
+    "offset": 31369,
+    "length": 38,
+    "text": "Gracioso: cont. Vigor aumentada para 5",
+    "raw": "Gracioso: cont. Vigor aumentada para 5"
+  },
+  {
+    "offset": 31982,
+    "length": 25,
+    "text": "(5) Joia de Hollow (Nv 3)",
+    "raw": "(5) Joia de Hollow (Nv 3)"
+  },
+  {
+    "offset": 32230,
+    "length": 21,
+    "text": "Reduza sua velocidade",
+    "raw": "Reduza sua velocidade"
+  },
+  {
+    "offset": 32415,
+    "length": 21,
+    "text": "Raio de Explosão aum.",
+    "raw": "Raio de Explosão aum."
+  },
+  {
+    "offset": 32549,
+    "length": 16,
+    "text": "(4) Lâmina Ravah",
+    "raw": "(4) Lâmina Ravah"
+  },
+  {
+    "offset": 33149,
+    "length": 18,
+    "text": "Enclausurado Pte 3",
+    "raw": "Enclausurado Pte 3"
+  },
+  {
+    "offset": 33280,
+    "length": 31,
+    "text": "Abre um portal para uma memória",
+    "raw": "Abre um portal para uma memória"
+  },
+  {
+    "offset": 33458,
+    "length": 22,
+    "text": "Recarga reduzida p/ 12",
+    "raw": "Recarga reduzida p/ 12"
+  },
+  {
+    "offset": 33516,
+    "length": 23,
+    "text": "Lança Perfurante (Nv 1)",
+    "raw": "Lança Perfurante (Nv 1)"
+  },
+  {
+    "offset": 33649,
+    "length": 16,
+    "text": "Legião do Abismo",
+    "raw": "Legião do Abismo"
+  },
+  {
+    "offset": 33722,
+    "length": 16,
+    "text": "Anlóg. Dir. Dir.",
+    "raw": "Anlóg. Dir. Dir."
+  },
+  {
+    "offset": 34486,
+    "length": 29,
+    "text": "Ache este item para melhorar!",
+    "raw": "Ache este item para melhorar!"
+  },
+  {
+    "offset": 34808,
+    "length": 16,
+    "text": "Olhe Como Brilho",
+    "raw": "Olhe Como Brilho"
+  },
+  {
+    "offset": 35227,
+    "length": 37,
+    "text": "Rachar Montanha causa 100% dano vamp.",
+    "raw": "Rachar Montanha causa 100% dano vamp."
+  },
+  {
+    "offset": 35760,
+    "length": 24,
+    "text": "(9) Olho de Vaton (Nv 3)",
+    "raw": "(9) Olho de Vaton (Nv 3)"
+  },
+  {
+    "offset": 36040,
+    "length": 18,
+    "text": "(7) Joia de Leodin",
+    "raw": "(7) Joia de Leodin"
+  },
+  {
+    "offset": 37019,
+    "length": 19,
+    "text": "Sens. Mira Vertical",
+    "raw": "Sens. Mira Vertical"
+  },
+  {
+    "offset": 37184,
+    "length": 22,
+    "text": "Aura Rebob. E10 (Nv 2)",
+    "raw": "Aura Rebob. E10 (Nv 2)"
+  },
+  {
+    "offset": 37305,
+    "length": 21,
+    "text": "Missão Grande Terraço",
+    "raw": "Missão Grande Terraço"
+  },
+  {
+    "offset": 37371,
+    "length": 26,
+    "text": "(7) Coroa de Leodin (Nv 2)",
+    "raw": "(7) Coroa de Leodin (Nv 2)"
+  },
+  {
+    "offset": 37498,
+    "length": 17,
+    "text": "Roda Coms. Slot 7",
+    "raw": "Roda Coms. Slot 7"
+  },
+  {
+    "offset": 38000,
+    "length": 29,
+    "text": "(6) Lanterna de Karriv (Nv 3)",
+    "raw": "(6) Lanterna de Karriv (Nv 3)"
+  },
+  {
+    "offset": 38160,
+    "length": 13,
+    "text": "+5 de carisma",
+    "raw": "+5 de carisma"
+  },
+  {
+    "offset": 39939,
+    "length": 23,
+    "text": "Chave Costa Lago Prínc.",
+    "raw": "Chave Costa Lago Prínc."
+  },
+  {
+    "offset": 40419,
+    "length": 15,
+    "text": "Zona Morta Mov.",
+    "raw": "Zona Morta Mov."
+  },
+  {
+    "offset": 40503,
+    "length": 29,
+    "text": "Ache este item para melhorar!",
+    "raw": "Ache este item para melhorar!"
+  },
+  {
+    "offset": 40582,
+    "length": 21,
+    "text": "Reduza sua velocidade",
+    "raw": "Reduza sua velocidade"
+  },
+  {
+    "offset": 40973,
+    "length": 29,
+    "text": "Arm. Bomba Fumaça Ring (Nv 4)",
+    "raw": "Arm. Bomba Fumaça Ring (Nv 4)"
+  },
+  {
+    "offset": 41054,
+    "length": 13,
+    "text": "Escadas Pte 6",
+    "raw": "Escadas Pte 6"
+  },
+  {
+    "offset": 41109,
+    "length": 28,
+    "text": "Portal p/ sair da Fenda Mem.",
+    "raw": "Portal p/ sair da Fenda Mem."
+  },
+  {
+    "offset": 41308,
+    "length": 24,
+    "text": "Missão Quebrar Atorment.",
+    "raw": "Missão Quebrar Atorment."
+  },
+  {
+    "offset": 41496,
+    "length": 17,
+    "text": "Coroa Perfur. E12",
+    "raw": "Coroa Perfur. E12"
+  },
+  {
+    "offset": 41688,
+    "length": 31,
+    "text": "Abre um portal para uma memória",
+    "raw": "Abre um portal para uma memória"
+  },
+  {
+    "offset": 41815,
+    "length": 21,
+    "text": "(10) Orbe de Grimwold",
+    "raw": "(10) Orbe de Grimwold"
+  },
+  {
+    "offset": 42622,
+    "length": 17,
+    "text": "ENTRANDO NA TORRE",
+    "raw": "ENTRANDO NA TORRE"
+  },
+  {
+    "offset": 42762,
+    "length": 21,
+    "text": "Sens. Mira Horizontal",
+    "raw": "Sens. Mira Horizontal"
+  },
+  {
+    "offset": 43038,
+    "length": 17,
+    "text": "Anlóg. Esq. Vert.",
+    "raw": "Anlóg. Esq. Vert."
+  },
+  {
+    "offset": 43272,
+    "length": 25,
+    "text": "Recarga reduzida para 20s",
+    "raw": "Recarga reduzida para 20s"
+  },
+  {
+    "offset": 43350,
+    "length": 13,
+    "text": "+5 de carisma",
+    "raw": "+5 de carisma"
+  },
+  {
+    "offset": 43683,
+    "length": 14,
+    "text": "Reflexão Pte 4",
+    "raw": "Reflexão Pte 4"
+  },
+  {
+    "offset": 43858,
+    "length": 22,
+    "text": "Portal p/ Lobby Treino",
+    "raw": "Portal p/ Lobby Treino"
+  },
+  {
+    "offset": 44087,
+    "length": 20,
+    "text": "Portal p/ Hub Treino",
+    "raw": "Portal p/ Hub Treino"
+  },
+  {
+    "offset": 45668,
+    "length": 56,
+    "text": "Inimigos no centro do cone são enraizados por 2 segundos",
+    "raw": "Inimigos no centro do cone são enraizados por 2 segundos"
+  },
+  {
+    "offset": 46054,
+    "length": 27,
+    "text": "Adagas Gêmeas Shasur (Nv 2)",
+    "raw": "Adagas Gêmeas Shasur (Nv 2)"
+  },
+  {
+    "offset": 46155,
+    "length": 19,
+    "text": "Canal de Time Ativo",
+    "raw": "Canal de Time Ativo"
+  },
+  {
+    "offset": 46513,
+    "length": 36,
+    "text": "Quão sensível o mouse e a câmera são",
+    "raw": "Quão sensível o mouse e a câmera são"
+  },
+  {
+    "offset": 46631,
+    "length": 27,
+    "text": "Usuário ou senha incorretos",
+    "raw": "Usuário ou senha incorretos"
+  },
+  {
+    "offset": 47137,
+    "length": 23,
+    "text": "Falha ao cancelar busca",
+    "raw": "Falha ao cancelar busca"
+  },
+  {
+    "offset": 47319,
+    "length": 24,
+    "text": "Missão Quebrar Atorment.",
+    "raw": "Missão Quebrar Atorment."
+  },
+  {
+    "offset": 47809,
+    "length": 16,
+    "text": "Bater na Bigorna",
+    "raw": "Bater na Bigorna"
+  },
+  {
+    "offset": 47913,
+    "length": 20,
+    "text": "Nômades Mar de Areia",
+    "raw": "Nômades Mar de Areia"
+  },
+  {
+    "offset": 48036,
+    "length": 18,
+    "text": "Anlóg. Dir. Horiz.",
+    "raw": "Anlóg. Dir. Horiz."
+  },
+  {
+    "offset": 48130,
+    "length": 26,
+    "text": "Duração aumentada para 10s",
+    "raw": "Duração aumentada para 10s"
+  },
+  {
+    "offset": 48266,
+    "length": 31,
+    "text": "Abre um portal para uma memória",
+    "raw": "Abre um portal para uma memória"
+  },
+  {
+    "offset": 48518,
+    "length": 9,
+    "text": "- 1 Vigor",
+    "raw": "- 1 Vigor"
+  },
+  {
+    "offset": 48573,
+    "length": 9,
+    "text": "- 3 Vigor",
+    "raw": "- 3 Vigor"
+  },
+  {
+    "offset": 48628,
+    "length": 9,
+    "text": "- 2 Vigor",
+    "raw": "- 2 Vigor"
+  },
+  {
+    "offset": 48805,
+    "length": 39,
+    "text": "Quebre os Atorment. e receba recompensa",
+    "raw": "Quebre os Atorment. e receba recompensa"
+  },
+  {
+    "offset": 49766,
+    "length": 25,
+    "text": "Nível 2: +5% dano à dist.",
+    "raw": "Nível 2: +5% dano à dist."
+  },
+  {
+    "offset": 50866,
+    "length": 38,
+    "text": "Regenera 8 de armad./s fora de combate",
+    "raw": "Regenera 8 de armad./s fora de combate"
+  },
+  {
+    "offset": 51886,
+    "length": 62,
+    "text": "Breve visão da sua equipe dos jogadores inimigos no mapa.",
+    "raw": "Temporarily give your team vision of enemy players on the map."
+  },
+  {
+    "offset": 52266,
+    "length": 39,
+    "text": "Quebre os Atorment. e receba recompensa",
+    "raw": "Quebre os Atorment. e receba recompensa"
+  },
+  {
+    "offset": 52369,
+    "length": 33,
+    "text": "Pirueta lança 2 facas por rotação",
+    "raw": "Pirueta lança 2 facas por rotação"
+  },
+  {
+    "offset": 52766,
+    "length": 35,
+    "text": "Portal p/ Cripta Cruzado Desconhec.",
+    "raw": "Portal p/ Cripta Cruzado Desconhec."
+  },
+  {
+    "offset": 52863,
+    "length": 25,
+    "text": "Definição de Eterno Pte 4",
+    "raw": "Definição de Eterno Pte 4"
+  },
+  {
+    "offset": 53544,
+    "length": 20,
+    "text": "Amul. Dreno Vida E11",
+    "raw": "Amul. Dreno Vida E11"
+  },
+  {
+    "offset": 53626,
+    "length": 116,
+    "text": "Derrubado enquanto essa habilidade estiver ativa, você ficará em fases e revive com 100 saúde. Dura 7 segundos.",
+    "raw": "If you are knocked down while this ability is active, you become Phased and Revive with 100 health. Lasts 7 seconds."
+  },
+  {
+    "offset": 53778,
+    "length": 29,
+    "text": "(10) Anéis de Grimwold (Nv 2)",
+    "raw": "(10) Anéis de Grimwold (Nv 2)"
+  },
+  {
+    "offset": 53847,
+    "length": 15,
+    "text": "A Sala do Trono",
+    "raw": "A Sala do Trono"
+  },
+  {
+    "offset": 54003,
+    "length": 18,
+    "text": "Anlóg. Esq. Horiz.",
+    "raw": "Anlóg. Esq. Horiz."
+  },
+  {
+    "offset": 54081,
+    "length": 29,
+    "text": "Ache este item para melhorar!",
+    "raw": "Ache este item para melhorar!"
+  },
+  {
+    "offset": 54418,
+    "length": 27,
+    "text": "Portal p/ o Reino de Mahara",
+    "raw": "Portal p/ o Reino de Mahara"
+  },
+  {
+    "offset": 54585,
+    "length": 20,
+    "text": "Fenda Mem. Lago Gelo",
+    "raw": "Fenda Mem. Lago Gelo"
+  },
+  {
+    "offset": 54893,
+    "length": 18,
+    "text": "Anlóg. Esq. Horiz.",
+    "raw": "Anlóg. Esq. Horiz."
+  },
+  {
+    "offset": 55456,
+    "length": 19,
+    "text": "Trocar Canal de Voz",
+    "raw": "Trocar Canal de Voz"
+  },
+  {
+    "offset": 56546,
+    "length": 28,
+    "text": "Portal p/ sair da Fenda Mem.",
+    "raw": "Portal p/ sair da Fenda Mem."
+  },
+  {
+    "offset": 56669,
+    "length": 26,
+    "text": "Crie 3 estalag. de cristal",
+    "raw": "Crie 3 estalag. de cristal"
+  },
+  {
+    "offset": 56996,
+    "length": 28,
+    "text": "Portal p/ sair da Fenda Mem.",
+    "raw": "Portal p/ sair da Fenda Mem."
+  },
+  {
+    "offset": 57690,
+    "length": 20,
+    "text": "Nômades Mar de Areia",
+    "raw": "Nômades Mar de Areia"
+  },
+  {
+    "offset": 57808,
+    "length": 21,
+    "text": "Reduza sua velocidade",
+    "raw": "Reduza sua velocidade"
+  },
+  {
+    "offset": 57923,
+    "length": 19,
+    "text": "Controle Switch Pro",
+    "raw": "Controle Switch Pro"
+  },
+  {
+    "offset": 58921,
+    "length": 17,
+    "text": "Anlóg. Dir. Vert.",
+    "raw": "Anlóg. Dir. Vert."
+  },
+  {
+    "offset": 59058,
+    "length": 25,
+    "text": "Recarga reduzida para 10s",
+    "raw": "Recarga reduzida para 10s"
+  },
+  {
+    "offset": 59457,
+    "length": 20,
+    "text": "Entrada do Hub Cent.",
+    "raw": "Entrada do Hub Cent."
+  },
+  {
+    "offset": 59565,
+    "length": 43,
+    "text": "Nível 2: Aumenta cura fora de combate p/ 14",
+    "raw": "Nível 2: Aumenta cura fora de combate p/ 14"
+  },
+  {
+    "offset": 59995,
+    "length": 24,
+    "text": "Passiva Aumento Dano 20%",
+    "raw": "Passiva Aumento Dano 20%"
+  },
+  {
+    "offset": 60124,
+    "length": 31,
+    "text": "Adquira para receber recompensa",
+    "raw": "Adquira para receber recompensa"
+  },
+  {
+    "offset": 60330,
+    "length": 21,
+    "text": "Gancho Impuls. (Nv 3)",
+    "raw": "Gancho Impuls. (Nv 3)"
+  },
+  {
+    "offset": 60599,
+    "length": 68,
+    "text": "Corre para frente, causando danos passa por inimigos em seu caminho.",
+    "raw": "Corre para frente, causando danos passa por inimigos em seu caminho."
+  },
+  {
+    "offset": 60911,
+    "length": 22,
+    "text": "Missão Caç. Urso Pte 2",
+    "raw": "Missão Caç. Urso Pte 2"
+  },
+  {
+    "offset": 61622,
+    "length": 32,
+    "text": "Nota: Isto também sairá do grupo",
+    "raw": "Nota: Isto também sairá do grupo"
+  },
+  {
+    "offset": 62177,
+    "length": 28,
+    "text": "(10) Joia de Grimwold (Nv 3)",
+    "raw": "(10) Joia de Grimwold (Nv 3)"
+  },
+  {
+    "offset": 62337,
+    "length": 25,
+    "text": "(3) Coroa de Edani (Nv 2)",
+    "raw": "(3) Coroa de Edani (Nv 2)"
+  },
+  {
+    "offset": 62409,
+    "length": 29,
+    "text": "Ache este item para melhorar!",
+    "raw": "Ache este item para melhorar!"
+  },
+  {
+    "offset": 62880,
+    "length": 15,
+    "text": "Lembrar do Fogo",
+    "raw": "Lembrar do Fogo"
+  },
+  {
+    "offset": 62950,
+    "length": 21,
+    "text": "Portal Cima Travessia",
+    "raw": "Portal Cima Travessia"
+  },
+  {
+    "offset": 63066,
+    "length": 28,
+    "text": "Portal p/ sair da Fenda Mem.",
+    "raw": "Portal p/ sair da Fenda Mem."
+  },
+  {
+    "offset": 63754,
+    "length": 25,
+    "text": "Definição de Eterno Pte 5",
+    "raw": "Definição de Eterno Pte 5"
+  },
+  {
+    "offset": 64200,
+    "length": 25,
+    "text": "Eliminações zeram recarga",
+    "raw": "Eliminações zeram recarga"
+  },
+  {
+    "offset": 64315,
+    "length": 20,
+    "text": "Saquear Sala Tesouro",
+    "raw": "Saquear Sala Tesouro"
+  },
+  {
+    "offset": 64689,
+    "length": 28,
+    "text": "Facas Arremesso Thorn (Nv 3)",
+    "raw": "Facas Arremesso Thorn (Nv 3)"
+  },
+  {
+    "offset": 64919,
+    "length": 17,
+    "text": "Grande Pal. Leste",
+    "raw": "Grande Pal. Leste"
+  },
+  {
+    "offset": 65160,
+    "length": 25,
+    "text": "(2) Joia de Irenna (Nv 3)",
+    "raw": "(2) Joia de Irenna (Nv 3)"
+  },
+  {
+    "offset": 65233,
+    "length": 57,
+    "text": "Totem p/ 40% Red. Dano p/ você e aliados por 8s (acumula)",
+    "raw": "Totem p/ 40% Red. Dano p/ você e aliados por 8s (acumula)"
+  },
+  {
+    "offset": 65463,
+    "length": 20,
+    "text": "Saquear Sala Tesouro",
+    "raw": "Saquear Sala Tesouro"
+  },
+  {
+    "offset": 290170,
+    "length": 29,
+    "text": "Amuleto Vórtice Rynshi (Nv 2)",
+    "raw": "Amuleto Vórtice Rynshi (Nv 2)"
+  },
+  {
+    "offset": 290854,
+    "length": 21,
+    "text": "(10) Joia de Grimwold",
+    "raw": "(10) Joia de Grimwold"
+  },
+  {
+    "offset": 291394,
+    "length": 15,
+    "text": "A Sala do Trono",
+    "raw": "A Sala do Trono"
+  },
+  {
+    "offset": 291452,
+    "length": 25,
+    "text": "Recarga reduzida para 10s",
+    "raw": "Recarga reduzida para 10s"
+  },
+  {
+    "offset": 292972,
+    "length": 15,
+    "text": "Aumento de dano",
+    "raw": "Aumento de dano"
+  },
+  {
+    "offset": 293339,
+    "length": 15,
+    "text": "Sens. da Câmera",
+    "raw": "Sens. da Câmera"
+  },
+  {
+    "offset": 293422,
+    "length": 18,
+    "text": "(1) Coroa de Dahla",
+    "raw": "(1) Coroa de Dahla"
+  },
+  {
+    "offset": 293541,
+    "length": 24,
+    "text": "(5) Arm de Hollow (Nv 3)",
+    "raw": "(5) Arm de Hollow (Nv 3)"
+  },
+  {
+    "offset": 293892,
+    "length": 22,
+    "text": "Cura aumentada para 75",
+    "raw": "Cura aumentada para 75"
+  },
+  {
+    "offset": 294151,
+    "length": 15,
+    "text": "Selo E10 (Nv 2)",
+    "raw": "Selo E10 (Nv 2)"
+  },
+  {
+    "offset": 294566,
+    "length": 20,
+    "text": "(8) Punhal de Rynshi",
+    "raw": "(8) Punhal de Rynshi"
+  },
+  {
+    "offset": 295677,
+    "length": 111,
+    "text": "Achamos que você foi desconectado de uma partida em andamento. Desculpe!! Você gostaria de se juntar à partida?",
+    "raw": "Oh no! We think you have been disconnected from a match in progress. Sorry! Would you like to rejoin the match?"
+  },
+  {
+    "offset": 296429,
+    "length": 21,
+    "text": "Joia de Karriv (Nv 2)",
+    "raw": "Joia de Karriv (Nv 2)"
+  },
+  {
+    "offset": 298786,
+    "length": 25,
+    "text": "(2) Joia de Irenna (Nv 2)",
+    "raw": "(2) Joia de Irenna (Nv 2)"
+  },
+  {
+    "offset": 299205,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 301014,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 301300,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 301461,
+    "length": 30,
+    "text": "Make sss your dreams come true",
+    "raw": "Make sss your dreams come true"
+  },
+  {
+    "offset": 302114,
+    "length": 18,
+    "text": "Shasur's Trap Joia",
+    "raw": "Shasur's Trap Joia"
+  },
+  {
+    "offset": 302888,
+    "length": 19,
+    "text": "(3) Gancho de Edani",
+    "raw": "(3) Gancho de Edani"
+  },
+  {
+    "offset": 303008,
+    "length": 25,
+    "text": "(5) Joia de Hollow  Lvl 3",
+    "raw": "(5) Joia de Hollow  Lvl 3"
+  },
+  {
+    "offset": 303153,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 304392,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 304679,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 304923,
+    "length": 16,
+    "text": "E10 Sigil (Nv 2)",
+    "raw": "E10 Sigil (Nv 2)"
+  },
+  {
+    "offset": 305281,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 305428,
+    "length": 37,
+    "text": "Override dmg type em piercing for 6 s",
+    "raw": "Override dmg type em piercing for 6 s"
+  },
+  {
+    "offset": 305994,
+    "length": 25,
+    "text": "Sss hits are 40% vampiric",
+    "raw": "Sss hits are 40% vampiric"
+  },
+  {
+    "offset": 306597,
+    "length": 20,
+    "text": "Gateway em The Bloom",
+    "raw": "Gateway em The Bloom"
+  },
+  {
+    "offset": 306976,
+    "length": 32,
+    "text": "Portal em The Sanctuary of Stone",
+    "raw": "Portal em The Sanctuary of Stone"
+  },
+  {
+    "offset": 307273,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 307694,
+    "length": 27,
+    "text": "(8) Cutelo de Rynshi (Nv 2)",
+    "raw": "(8) Cutelo de Rynshi (Nv 2)"
+  },
+  {
+    "offset": 308011,
+    "length": 36,
+    "text": "Ring's Blade of Teleportation (Nv 4)",
+    "raw": "Ring's Blade of Teleportation (Nv 4)"
+  },
+  {
+    "offset": 308202,
+    "length": 18,
+    "text": "(8) Joia de Rynshi",
+    "raw": "(8) Joia de Rynshi"
+  },
+  {
+    "offset": 308267,
+    "length": 18,
+    "text": "Mostrar resumo",
+    "raw": "Show Match Summary"
+  },
+  {
+    "offset": 309608,
+    "length": 16,
+    "text": "(6) Pá de Karriv",
+    "raw": "(6) Pá de Karriv"
+  },
+  {
+    "offset": 309946,
+    "length": 28,
+    "text": "(7) Machado de Leodin (Nv 3)",
+    "raw": "(7) Machado de Leodin (Nv 3)"
+  },
+  {
+    "offset": 310251,
+    "length": 13,
+    "text": "Stick Dir Esq",
+    "raw": "Stick Dir Esq"
+  },
+  {
+    "offset": 310472,
+    "length": 29,
+    "text": "Portal em The Realm of Mahara",
+    "raw": "Portal em The Realm of Mahara"
+  },
+  {
+    "offset": 310592,
+    "length": 29,
+    "text": "Gateway em Forbidden Passages",
+    "raw": "Gateway em Forbidden Passages"
+  },
+  {
+    "offset": 316402,
+    "length": 42,
+    "text": "Time [Bind]TargetName[/bind] foi vencedor",
+    "raw": "Team [bind]TargetName[/bind] won the match"
+  },
+  {
+    "offset": 317250,
+    "length": 56,
+    "text": "Projéteis que causam danos causados ​​em uma linha reta.",
+    "raw": "Projéteis que causam danos causados ​​em uma linha reta."
+  },
+  {
+    "offset": 317504,
+    "length": 42,
+    "text": "Passively retaliate 25% of dmg done em you",
+    "raw": "Passively retaliate 25% of dmg done em you"
+  },
+  {
+    "offset": 317594,
+    "length": 23,
+    "text": "Recarga reduced em 15 s",
+    "raw": "Recarga reduced em 15 s"
+  },
+  {
+    "offset": 317828,
+    "length": 29,
+    "text": "Falhou em cancelar a procura.",
+    "raw": "Failed to cancel matchmaking."
+  },
+  {
+    "offset": 318151,
+    "length": 31,
+    "text": "Hounds health is aumenta em 125",
+    "raw": "Hounds health is aumenta em 125"
+  },
+  {
+    "offset": 318358,
+    "length": 24,
+    "text": "(1) Joia de Dahla (Nv 3)",
+    "raw": "(1) Joia de Dahla (Nv 3)"
+  },
+  {
+    "offset": 319019,
+    "length": 19,
+    "text": "Teleport em Harmony",
+    "raw": "Teleport em Harmony"
+  },
+  {
+    "offset": 320381,
+    "length": 31,
+    "text": "Gust silences Endurance for 2 s",
+    "raw": "Gust silences Endurance for 2 s"
+  },
+  {
+    "offset": 320569,
+    "length": 14,
+    "text": "ARMAR AN EMOTE",
+    "raw": "ARMAR AN EMOTE"
+  },
+  {
+    "offset": 321583,
+    "length": 32,
+    "text": "Swpas evades em one button press",
+    "raw": "Swpas evades em one button press"
+  },
+  {
+    "offset": 321783,
+    "length": 29,
+    "text": "Maul's Protection Joia (Nv 3)",
+    "raw": "Maul's Protection Joia (Nv 3)"
+  },
+  {
+    "offset": 322432,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 322569,
+    "length": 13,
+    "text": "Stick Dir Esq",
+    "raw": "Stick Dir Esq"
+  },
+  {
+    "offset": 323201,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 326477,
+    "length": 21,
+    "text": "Portal em Scriptorium",
+    "raw": "Portal em Scriptorium"
+  },
+  {
+    "offset": 326788,
+    "length": 27,
+    "text": "(4) Chakram de Ravah (Nv 3)",
+    "raw": "(4) Chakram de Ravah (Nv 3)"
+  },
+  {
+    "offset": 327737,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 331344,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 331433,
+    "length": 24,
+    "text": "(1) Faca de Dahla (Nv 3)",
+    "raw": "(1) Faca de Dahla (Nv 3)"
+  },
+  {
+    "offset": 332109,
+    "length": 28,
+    "text": "(10) Joia de Grimwold (Nv 2)",
+    "raw": "(10) Joia de Grimwold (Nv 2)"
+  },
+  {
+    "offset": 333086,
+    "length": 45,
+    "text": "Regenerate 10 health per s when out of combat",
+    "raw": "Regenerate 10 health per s when out of combat"
+  },
+  {
+    "offset": 333468,
+    "length": 35,
+    "text": "Penelope's Porcelain Parasol (Nv 3)",
+    "raw": "Penelope's Porcelain Parasol (Nv 3)"
+  },
+  {
+    "offset": 334500,
+    "length": 36,
+    "text": "Acquire em recieve an instant reward",
+    "raw": "Acquire em recieve an instant reward"
+  },
+  {
+    "offset": 334582,
+    "length": 30,
+    "text": "Thorn's Throwing Knives (Nv 4)",
+    "raw": "Thorn's Throwing Knives (Nv 4)"
+  },
+  {
+    "offset": 336495,
+    "length": 32,
+    "text": "Cegueira, duração aumenta em  6s",
+    "raw": "Cegueira, duração aumenta em  6s"
+  },
+  {
+    "offset": 336849,
+    "length": 26,
+    "text": "Portal Sala Disputa Time 2",
+    "raw": "Portal Sala Disputa Time 2"
+  },
+  {
+    "offset": 336936,
+    "length": 24,
+    "text": "Maul's Frozen Axe (Nv 3)",
+    "raw": "Maul's Frozen Axe (Nv 3)"
+  },
+  {
+    "offset": 337710,
+    "length": 19,
+    "text": "(5) Coroa de Hollow",
+    "raw": "(5) Coroa de Hollow"
+  },
+  {
+    "offset": 338552,
+    "length": 18,
+    "text": "(4) Coroa de Ravah",
+    "raw": "(4) Coroa de Ravah"
+  },
+  {
+    "offset": 339036,
+    "length": 84,
+    "text": "Don't spend any endurance pips for 4 s, apply a debuff em enemies so they cant evade",
+    "raw": "Don't spend any endurance pips for 4 s, apply a debuff em enemies so they cant evade"
+  },
+  {
+    "offset": 339694,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 339775,
+    "length": 38,
+    "text": "Ferocious: Melee damage aumenta by 20%",
+    "raw": "Ferocious: Melee damage aumenta by 20%"
+  },
+  {
+    "offset": 340222,
+    "length": 21,
+    "text": "E11's Life Drain Joia",
+    "raw": "E11's Life Drain Joia"
+  },
+  {
+    "offset": 344683,
+    "length": 36,
+    "text": "Ring's Blade of Teleportation (Nv 2)",
+    "raw": "Ring's Blade of Teleportation (Nv 2)"
+  },
+  {
+    "offset": 344982,
+    "length": 14,
+    "text": "Stick Esq Vert",
+    "raw": "Stick Esq Vert"
+  },
+  {
+    "offset": 345359,
+    "length": 19,
+    "text": "(5) Coroa de Hollow",
+    "raw": "(5) Coroa de Hollow"
+  },
+  {
+    "offset": 345568,
+    "length": 26,
+    "text": "(9) Cajado de Vaton (Nv 2)",
+    "raw": "(9) Cajado de Vaton (Nv 2)"
+  },
+  {
+    "offset": 346356,
+    "length": 26,
+    "text": "(1) Lâmina de Dahla (Nv 3)",
+    "raw": "(1) Lâmina de Dahla (Nv 3)"
+  },
+  {
+    "offset": 346422,
+    "length": 20,
+    "text": "Gateway em The Lifts",
+    "raw": "Gateway em The Lifts"
+  },
+  {
+    "offset": 347155,
+    "length": 26,
+    "text": "Eliminations reset recarga",
+    "raw": "Eliminations reset recarga"
+  },
+  {
+    "offset": 351438,
+    "length": 18,
+    "text": "Teleport em Mahara",
+    "raw": "Teleport em Mahara"
+  },
+  {
+    "offset": 351489,
+    "length": 27,
+    "text": "Ring's Hand Crossbow (Nv 2)",
+    "raw": "Ring's Hand Crossbow (Nv 2)"
+  },
+  {
+    "offset": 351916,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 352843,
+    "length": 46,
+    "text": "Deep Pockets: Max stack of consumables aumenta",
+    "raw": "Deep Pockets: Max stack of consumables aumenta"
+  },
+  {
+    "offset": 353001,
+    "length": 29,
+    "text": "Shasur's Backlash Joia (Nv 3)",
+    "raw": "Shasur's Backlash Joia (Nv 3)"
+  },
+  {
+    "offset": 355068,
+    "length": 20,
+    "text": "(8) Cutelo de Rynshi",
+    "raw": "(8) Cutelo de Rynshi"
+  },
+  {
+    "offset": 356061,
+    "length": 19,
+    "text": "Vampiric Joia lvl 3",
+    "raw": "Vampiric Joia lvl 3"
+  },
+  {
+    "offset": 356252,
+    "length": 40,
+    "text": "Somente o líder pode cancelar a procura!",
+    "raw": "Only party leader can cancel matchmaking"
+  },
+  {
+    "offset": 356930,
+    "length": 19,
+    "text": "(7) Lança de Leodin",
+    "raw": "(7) Lança de Leodin"
+  },
+  {
+    "offset": 357315,
+    "length": 25,
+    "text": "Sss hits are 40% piercing",
+    "raw": "Sss hits are 40% piercing"
+  },
+  {
+    "offset": 357821,
+    "length": 23,
+    "text": "Ammo count aumenta em 3",
+    "raw": "Ammo count aumenta em 3"
+  },
+  {
+    "offset": 358529,
+    "length": 23,
+    "text": "Portal em Aswren's Tree",
+    "raw": "Portal em Aswren's Tree"
+  },
+  {
+    "offset": 358818,
+    "length": 13,
+    "text": "Stick Dir Esq",
+    "raw": "Stick Dir Esq"
+  },
+  {
+    "offset": 359572,
+    "length": 41,
+    "text": "Tem certeza de que quer deixar a partida?",
+    "raw": "Are you sure you want em leave the match?"
+  },
+  {
+    "offset": 360078,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 360201,
+    "length": 63,
+    "text": "Bloqueia os danos. Ataque enquanto bloqueia arremessará o alvo.",
+    "raw": "Bloqueia os danos. Ataque enquanto bloqueia arremessará o alvo."
+  },
+  {
+    "offset": 360330,
+    "length": 27,
+    "text": "Portal em Tombs of Nobility",
+    "raw": "Portal em Tombs of Nobility"
+  },
+  {
+    "offset": 360458,
+    "length": 34,
+    "text": "(10) Joia de Grimwold (TMP) (Nv 2)",
+    "raw": "(10) Joia de Grimwold (TMP) (Nv 2)"
+  },
+  {
+    "offset": 360538,
+    "length": 21,
+    "text": "E11's Life Drain Joia",
+    "raw": "E11's Life Drain Joia"
+  },
+  {
+    "offset": 360751,
+    "length": 147,
+    "text": "After you've joined the server, link your Discord em access exclusive channels, and team up with people in the server using the Find Party feature!",
+    "raw": "After you've joined the server, link your Discord em access exclusive channels, and team up with people in the server using the Find Party feature!"
+  },
+  {
+    "offset": 361478,
+    "length": 25,
+    "text": "(5) Joia de Hollow  Lvl 2",
+    "raw": "(5) Joia de Hollow  Lvl 2"
+  },
+  {
+    "offset": 361747,
+    "length": 17,
+    "text": "Aura size aumenta",
+    "raw": "Aura size aumenta"
+  },
+  {
+    "offset": 362058,
+    "length": 22,
+    "text": "Teleport em Death Isle",
+    "raw": "Teleport em Death Isle"
+  },
+  {
+    "offset": 362711,
+    "length": 18,
+    "text": "(5) Joia de Hollow",
+    "raw": "(5) Joia de Hollow"
+  },
+  {
+    "offset": 363312,
+    "length": 24,
+    "text": "Thorn's Life Joia (Nv 2)",
+    "raw": "Thorn's Life Joia (Nv 2)"
+  },
+  {
+    "offset": 363773,
+    "length": 19,
+    "text": "SSS TICKETS CLAIMED",
+    "raw": "SSS TICKETS CLAIMED"
+  },
+  {
+    "offset": 364361,
+    "length": 13,
+    "text": "Sair da Fenda",
+    "raw": "Sair da Fenda"
+  },
+  {
+    "offset": 364670,
+    "length": 24,
+    "text": "Health of tether aumenta",
+    "raw": "Health of tether aumenta"
+  },
+  {
+    "offset": 365303,
+    "length": 12,
+    "text": "Pino de Cura",
+    "raw": "Pino de Cura"
+  },
+  {
+    "offset": 365739,
+    "length": 19,
+    "text": "Return em Main Menu",
+    "raw": "Return em Main Menu"
+  },
+  {
+    "offset": 365791,
+    "length": 36,
+    "text": "Ring's Blade of Teleportation (Nv 3)",
+    "raw": "Ring's Blade of Teleportation (Nv 3)"
+  },
+  {
+    "offset": 366387,
+    "length": 29,
+    "text": "(1) Joia de Dahla Joia (Nv 2)",
+    "raw": "(1) Joia de Dahla Joia (Nv 2)"
+  },
+  {
+    "offset": 366991,
+    "length": 29,
+    "text": "Forge's Searing Shovel (Nv 3)",
+    "raw": "Forge's Searing Shovel (Nv 3)"
+  },
+  {
+    "offset": 368547,
+    "length": 18,
+    "text": "(7) Joia de Leodin",
+    "raw": "(7) Joia de Leodin"
+  },
+  {
+    "offset": 368614,
+    "length": 15,
+    "text": "E12 Joia Rooted",
+    "raw": "E12 Joia Rooted"
+  },
+  {
+    "offset": 368778,
+    "length": 58,
+    "text": "Maleável: aumenta Cura dos seus Itens e Habilidades em 50%",
+    "raw": "Maleável: aumenta Cura dos seus Itens e Habilidades em 50%"
+  },
+  {
+    "offset": 369856,
+    "length": 68,
+    "text": "Sem filas disponíveis. Para obter a programação do teste, Discord.",
+    "raw": "No queues available. Please check Discord for the Playtest schedule."
+  },
+  {
+    "offset": 370620,
+    "length": 63,
+    "text": "Recupera seu ESCUDO ao longo do tempo. Danos anularam o efeito.",
+    "raw": "Recupera seu ESCUDO ao longo do tempo. Danos anularam o efeito."
+  },
+  {
+    "offset": 371330,
+    "length": 32,
+    "text": "Cegueira, duração aumenta em  5s",
+    "raw": "Cegueira, duração aumenta em  5s"
+  },
+  {
+    "offset": 371460,
+    "length": 22,
+    "text": "Returning em Main Menu",
+    "raw": "Returning em Main Menu"
+  },
+  {
+    "offset": 373240,
+    "length": 14,
+    "text": "Stick Esq Vert",
+    "raw": "Stick Esq Vert"
+  },
+  {
+    "offset": 374606,
+    "length": 24,
+    "text": "(3) Joia de Edani (Nv 2)",
+    "raw": "(3) Joia de Edani (Nv 2)"
+  },
+  {
+    "offset": 375423,
+    "length": 29,
+    "text": "Portal em Enlightened Chamber",
+    "raw": "Portal em Enlightened Chamber"
+  },
+  {
+    "offset": 376512,
+    "length": 24,
+    "text": "Portal em The Understory",
+    "raw": "Portal em The Understory"
+  },
+  {
+    "offset": 376841,
+    "length": 183,
+    "text": "Entrou [bind]TargetName[/bind] canal voz. Pressione [input map=Voice]ToggleVoiceFocus[/input] para trocar canal de voz. Pressione [input map=Voice]ToggleMicrophone[/input] para mutar.",
+    "raw": "Joined [bind]TargetName[/bind] voice channel. Press [input map=Voice]ToggleVoiceFocus[/input] to switch voice channels. Press [input map=Voice]ToggleMicrophone[/input] to toggle mute."
+  },
+  {
+    "offset": 377219,
+    "length": 25,
+    "text": "(2) Joia de Irenna (Nv 2)",
+    "raw": "(2) Joia de Irenna (Nv 2)"
+  },
+  {
+    "offset": 377292,
+    "length": 32,
+    "text": "Portal em The Sanctuary of Stone",
+    "raw": "Portal em The Sanctuary of Stone"
+  },
+  {
+    "offset": 377764,
+    "length": 23,
+    "text": "Portal p/ Sala Monstros",
+    "raw": "Portal p/ Sala Monstros"
+  },
+  {
+    "offset": 377913,
+    "length": 26,
+    "text": "(7) Lança de Leodin (Nv 3)",
+    "raw": "(7) Lança de Leodin (Nv 3)"
+  },
+  {
+    "offset": 379530,
+    "length": 19,
+    "text": "Portal em Reliquary",
+    "raw": "Portal em Reliquary"
+  },
+  {
+    "offset": 379995,
+    "length": 19,
+    "text": "(9) Cajado de Vaton",
+    "raw": "(9) Cajado de Vaton"
+  },
+  {
+    "offset": 380606,
+    "length": 25,
+    "text": "Sss hits are 25% piercing",
+    "raw": "Sss hits are 25% piercing"
+  },
+  {
+    "offset": 381131,
+    "length": 29,
+    "text": "Shasur's Fan of Blades (Nv 3)",
+    "raw": "Shasur's Fan of Blades (Nv 3)"
+  },
+  {
+    "offset": 381613,
+    "length": 23,
+    "text": "(9) Joia de Vaton (TMP)",
+    "raw": "(9) Joia de Vaton (TMP)"
+  },
+  {
+    "offset": 382142,
+    "length": 23,
+    "text": "Recarga reduced em 14 s",
+    "raw": "Recarga reduced em 14 s"
+  },
+  {
+    "offset": 385778,
+    "length": 23,
+    "text": "Portal da Sala Monstros",
+    "raw": "Portal da Sala Monstros"
+  },
+  {
+    "offset": 386154,
+    "length": 28,
+    "text": "(10) Orbe de Grimwold (Nv 2)",
+    "raw": "(10) Orbe de Grimwold (Nv 2)"
+  },
+  {
+    "offset": 386225,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 386790,
+    "length": 26,
+    "text": "Reset Settings em Defaults",
+    "raw": "Reset Settings em Defaults"
+  },
+  {
+    "offset": 387930,
+    "length": 22,
+    "text": "Duração aumenta em 7 s",
+    "raw": "Duração aumenta em 7 s"
+  },
+  {
+    "offset": 388135,
+    "length": 18,
+    "text": "Teleport em Mahara",
+    "raw": "Teleport em Mahara"
+  },
+  {
+    "offset": 388754,
+    "length": 25,
+    "text": "E10's Rewind Aura  (Nv 3)",
+    "raw": "E10's Rewind Aura  (Nv 3)"
+  },
+  {
+    "offset": 389276,
+    "length": 68,
+    "text": "Arremessar um oponente o marca e ele sofre 25% a mais de dano por 5s",
+    "raw": "Arremessar um oponente o marca e ele sofre 25% a mais de dano por 5s"
+  },
+  {
+    "offset": 392439,
+    "length": 22,
+    "text": "(10) Coroa de Grimwold",
+    "raw": "(10) Coroa de Grimwold"
+  },
+  {
+    "offset": 392563,
+    "length": 30,
+    "text": "Torne-se firme por 3 segundos.",
+    "raw": "Torne-se firme por 3 segundos."
+  },
+  {
+    "offset": 392720,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 393021,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 393164,
+    "length": 25,
+    "text": "Lightbringer Armor (Nv 1)",
+    "raw": "Lightbringer Armor (Nv 1)"
+  },
+  {
+    "offset": 393787,
+    "length": 23,
+    "text": "Portal em Rathan's Fall",
+    "raw": "Portal em Rathan's Fall"
+  },
+  {
+    "offset": 395020,
+    "length": 18,
+    "text": "(4) Besta de Ravah",
+    "raw": "(4) Besta de Ravah"
+  },
+  {
+    "offset": 396057,
+    "length": 16,
+    "text": "Reset em Default",
+    "raw": "Reset em Default"
+  },
+  {
+    "offset": 396292,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 398102,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 400005,
+    "length": 14,
+    "text": "Armar Weapon 2",
+    "raw": "Armar Weapon 2"
+  },
+  {
+    "offset": 400128,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 400473,
+    "length": 27,
+    "text": "Teleport em Prison of Bones",
+    "raw": "Teleport em Prison of Bones"
+  },
+  {
+    "offset": 401062,
+    "length": 32,
+    "text": "Shasur's Assassin's Crown (Nv 3)",
+    "raw": "Shasur's Assassin's Crown (Nv 3)"
+  },
+  {
+    "offset": 401271,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 401340,
+    "length": 34,
+    "text": "Kassan's Chain Breaker Joia (Nv 2)",
+    "raw": "Kassan's Chain Breaker Joia (Nv 2)"
+  },
+  {
+    "offset": 401422,
+    "length": 25,
+    "text": "(8) Joia de Rynshi (Nv 3)",
+    "raw": "(8) Joia de Rynshi (Nv 3)"
+  },
+  {
+    "offset": 402149,
+    "length": 76,
+    "text": "Who is the fool now? Hmmm? Who is the FOOL?  I can't die, I refuse em - ack!",
+    "raw": "Who is the fool now? Hmmm? Who is the FOOL?  I can't die, I refuse em - ack!"
+  },
+  {
+    "offset": 402264,
+    "length": 21,
+    "text": "Portal em Royal Crypt",
+    "raw": "Portal em Royal Crypt"
+  },
+  {
+    "offset": 403553,
+    "length": 27,
+    "text": "(8) Punhal de Rynshi (Nv 2)",
+    "raw": "(8) Punhal de Rynshi (Nv 2)"
+  },
+  {
+    "offset": 403619,
+    "length": 13,
+    "text": "Sair da Fenda",
+    "raw": "Sair da Fenda"
+  },
+  {
+    "offset": 403977,
+    "length": 23,
+    "text": "ARMAR AN ANCHOR ABILITY",
+    "raw": "ARMAR AN ANCHOR ABILITY"
+  },
+  {
+    "offset": 404796,
+    "length": 28,
+    "text": "Lightbringer's Hammer (Nv 1)",
+    "raw": "Lightbringer's Hammer (Nv 1)"
+  },
+  {
+    "offset": 405379,
+    "length": 33,
+    "text": "Só o líder pode buscar partida",
+    "raw": "Only party leader can start match"
+  },
+  {
+    "offset": 406153,
+    "length": 25,
+    "text": "Sss hits are 25% piercing",
+    "raw": "Sss hits are 25% piercing"
+  },
+  {
+    "offset": 406306,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 407698,
+    "length": 12,
+    "text": "Pino de Cura",
+    "raw": "Pino de Cura"
+  },
+  {
+    "offset": 408065,
+    "length": 21,
+    "text": "Piercing Spear (Nv 1)",
+    "raw": "Piercing Spear (Nv 1)"
+  },
+  {
+    "offset": 408382,
+    "length": 24,
+    "text": "(4) Joia de Ravah (Nv 2)",
+    "raw": "(4) Joia de Ravah (Nv 2)"
+  },
+  {
+    "offset": 408731,
+    "length": 26,
+    "text": "(8) Coroa de Rynshi (Nv 3)",
+    "raw": "(8) Coroa de Rynshi (Nv 3)"
+  },
+  {
+    "offset": 409628,
+    "length": 20,
+    "text": "(2) Espada de Irenna",
+    "raw": "(2) Espada de Irenna"
+  },
+  {
+    "offset": 409808,
+    "length": 21,
+    "text": "Gateway em Key Towers",
+    "raw": "Gateway em Key Towers"
+  },
+  {
+    "offset": 411454,
+    "length": 14,
+    "text": "Stick Esq Vert",
+    "raw": "Stick Esq Vert"
+  },
+  {
+    "offset": 412289,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 412592,
+    "length": 12,
+    "text": "Pino de Cura",
+    "raw": "Pino de Cura"
+  },
+  {
+    "offset": 412649,
+    "length": 29,
+    "text": "Tsu'bo's Run Free Joia (Nv 3)",
+    "raw": "Tsu'bo's Run Free Joia (Nv 3)"
+  },
+  {
+    "offset": 412985,
+    "length": 23,
+    "text": "Recarga reduced em 14 s",
+    "raw": "Recarga reduced em 14 s"
+  },
+  {
+    "offset": 413884,
+    "length": 46,
+    "text": "Level 2: Damage reduction aumenta by 5% -> 30%",
+    "raw": "Level 2: Damage reduction aumenta by 5% -> 30%"
+  },
+  {
+    "offset": 413976,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 414172,
+    "length": 21,
+    "text": "Blind Duração Aumenta",
+    "raw": "Blind Duração Aumenta"
+  },
+  {
+    "offset": 414515,
+    "length": 17,
+    "text": "Sentinel Eye Joia",
+    "raw": "Sentinel Eye Joia"
+  },
+  {
+    "offset": 415067,
+    "length": 97,
+    "text": "Invocar um santuário. Sua equipe pode comprar itens e ressuscitar aliados caídos aqui. Dura 30s.",
+    "raw": "Summon a Shrine. Your team can purchase items and resurrect fallen allies here. Lasts 30 seconds."
+  },
+  {
+    "offset": 415834,
+    "length": 23,
+    "text": "Portal em Aswren's Tree",
+    "raw": "Portal em Aswren's Tree"
+  },
+  {
+    "offset": 416335,
+    "length": 42,
+    "text": "Regenerate 2 armor per s when in of combat",
+    "raw": "Regenerate 2 armor per s when in of combat"
+  },
+  {
+    "offset": 416848,
+    "length": 26,
+    "text": "(3) Garras de Edani (Nv 3)",
+    "raw": "(3) Garras de Edani (Nv 3)"
+  },
+  {
+    "offset": 418252,
+    "length": 43,
+    "text": "Persistent: Abiility Recarga are 20% faster",
+    "raw": "Persistent: Abiility Recarga are 20% faster"
+  },
+  {
+    "offset": 418446,
+    "length": 26,
+    "text": "(5) Coroa de Hollow (Nv 3)",
+    "raw": "(5) Coroa de Hollow (Nv 3)"
+  },
+  {
+    "offset": 419320,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 419546,
+    "length": 61,
+    "text": "Cold-blooded: 25% Aumenta damage em stunned or slowed enemies",
+    "raw": "Cold-blooded: 25% Aumenta damage em stunned or slowed enemies"
+  },
+  {
+    "offset": 419718,
+    "length": 23,
+    "text": "(6) Pá de Karriv (Nv 2)",
+    "raw": "(6) Pá de Karriv (Nv 2)"
+  },
+  {
+    "offset": 419948,
+    "length": 14,
+    "text": "Stick Esq Vert",
+    "raw": "Stick Esq Vert"
+  },
+  {
+    "offset": 420117,
+    "length": 18,
+    "text": "(8) Joia de Rynshi",
+    "raw": "(8) Joia de Rynshi"
+  },
+  {
+    "offset": 420470,
+    "length": 49,
+    "text": "Allows you (solo) em redrop at anytime on the map",
+    "raw": "Allows you (solo) em redrop at anytime on the map"
+  },
+  {
+    "offset": 421126,
+    "length": 28,
+    "text": "Shasur's Twin Daggers (Nv 3)",
+    "raw": "Shasur's Twin Daggers (Nv 3)"
+  },
+  {
+    "offset": 421328,
+    "length": 29,
+    "text": "Portal em The Realm of Mahara",
+    "raw": "Portal em The Realm of Mahara"
+  },
+  {
+    "offset": 421564,
+    "length": 18,
+    "text": "(2) Joia de Irenna",
+    "raw": "(2) Joia de Irenna"
+  },
+  {
+    "offset": 422870,
+    "length": 19,
+    "text": "Vampiric Joia lvl 2",
+    "raw": "Vampiric Joia lvl 2"
+  },
+  {
+    "offset": 423372,
+    "length": 27,
+    "text": "Tsu'bo's Boom-Chakas (Nv 3)",
+    "raw": "Tsu'bo's Boom-Chakas (Nv 3)"
+  },
+  {
+    "offset": 424005,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 424200,
+    "length": 33,
+    "text": "Gateway em The Sanctuary of Stone",
+    "raw": "Gateway em The Sanctuary of Stone"
+  },
+  {
+    "offset": 424571,
+    "length": 19,
+    "text": "Lunging Hook (Nv 2)",
+    "raw": "Lunging Hook (Nv 2)"
+  },
+  {
+    "offset": 424808,
+    "length": 23,
+    "text": "Recarga reduced em 13 s",
+    "raw": "Recarga reduced em 13 s"
+  },
+  {
+    "offset": 424947,
+    "length": 46,
+    "text": "This key can be used em enter the Guard's Room",
+    "raw": "This key can be used em enter the Guard's Room"
+  },
+  {
+    "offset": 425106,
+    "length": 19,
+    "text": "Teleport em Harmony",
+    "raw": "Teleport em Harmony"
+  },
+  {
+    "offset": 425994,
+    "length": 22,
+    "text": "(6) Lanterna de Karriv",
+    "raw": "(6) Lanterna de Karriv"
+  },
+  {
+    "offset": 428713,
+    "length": 16,
+    "text": "NOVO NO JOGO?",
+    "raw": "NEW TO THE GAME?"
+  },
+  {
+    "offset": 429166,
+    "length": 16,
+    "text": "E10 Sigil (Nv 3)",
+    "raw": "E10 Sigil (Nv 3)"
+  },
+  {
+    "offset": 429472,
+    "length": 27,
+    "text": "(10) Joia de Grimwold (TMP)",
+    "raw": "(10) Joia de Grimwold (TMP)"
+  },
+  {
+    "offset": 430420,
+    "length": 27,
+    "text": "Kassan's Chain Breaker Joia",
+    "raw": "Kassan's Chain Breaker Joia"
+  },
+  {
+    "offset": 433112,
+    "length": 22,
+    "text": "Portal em Training Hub",
+    "raw": "Portal em Training Hub"
+  },
+  {
+    "offset": 434753,
+    "length": 18,
+    "text": "(3) Coroa de Edani",
+    "raw": "(3) Coroa de Edani"
+  },
+  {
+    "offset": 436166,
+    "length": 26,
+    "text": "Eliminations reset recarga",
+    "raw": "Eliminations reset recarga"
+  },
+  {
+    "offset": 437072,
+    "length": 27,
+    "text": "Portal em Theatre of Blades",
+    "raw": "Portal em Theatre of Blades"
+  },
+  {
+    "offset": 437552,
+    "length": 30,
+    "text": "Lightbringer's Nanobots (Nv 1)",
+    "raw": "Lightbringer's Nanobots (Nv 1)"
+  },
+  {
+    "offset": 438668,
+    "length": 30,
+    "text": "(10) Coroa de Grimwold  (Nv 3)",
+    "raw": "(10) Coroa de Grimwold  (Nv 3)"
+  },
+  {
+    "offset": 438980,
+    "length": 25,
+    "text": "(6) Joia de Karriv (Nv 3)",
+    "raw": "(6) Joia de Karriv (Nv 3)"
+  },
+  {
+    "offset": 439900,
+    "length": 28,
+    "text": "Teleport em Training Grounds",
+    "raw": "Teleport em Training Grounds"
+  },
+  {
+    "offset": 440232,
+    "length": 27,
+    "text": "Ring's Hand Crossbow (Nv 4)",
+    "raw": "Ring's Hand Crossbow (Nv 4)"
+  },
+  {
+    "offset": 440514,
+    "length": 29,
+    "text": "Forge's Searing Shovel (Nv 2)",
+    "raw": "Forge's Searing Shovel (Nv 2)"
+  },
+  {
+    "offset": 440735,
+    "length": 73,
+    "text": "Activate em have infinite endurance for 4 s and zap your enemies mobility",
+    "raw": "Activate em have infinite endurance for 4 s and zap your enemies mobility"
+  },
+  {
+    "offset": 440917,
+    "length": 58,
+    "text": "Fire a laser that hits sss targets in range (hold em fire)",
+    "raw": "Fire a laser that hits sss targets in range (hold em fire)"
+  },
+  {
+    "offset": 441324,
+    "length": 17,
+    "text": "Chave Asilo Quest",
+    "raw": "Chave Asilo Quest"
+  },
+  {
+    "offset": 443422,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 444067,
+    "length": 25,
+    "text": "Amuleto Proteção Maul Lv2",
+    "raw": "Amuleto Proteção Maul Lv2"
+  },
+  {
+    "offset": 444374,
+    "length": 26,
+    "text": "Atordoará jogadores por 1s",
+    "raw": "Atordoará jogadores por 1s"
+  },
+  {
+    "offset": 445841,
+    "length": 34,
+    "text": "Kassan's Chain Breaker Joia (Nv 3)",
+    "raw": "Kassan's Chain Breaker Joia (Nv 3)"
+  },
+  {
+    "offset": 445923,
+    "length": 163,
+    "text": "FYI: We need em “see” your servers and roles for social matchmaking. We access server IDs only, not names, to help you find teammates in your favorite communities.",
+    "raw": "FYI: We need em “see” your servers and roles for social matchmaking. We access server IDs only, not names, to help you find teammates in your favorite communities."
+  },
+  {
+    "offset": 446535,
+    "length": 12,
+    "text": "Immune em CC",
+    "raw": "Immune em CC"
+  },
+  {
+    "offset": 446586,
+    "length": 25,
+    "text": "Portal em the Memory Rift",
+    "raw": "Portal em the Memory Rift"
+  },
+  {
+    "offset": 446859,
+    "length": 33,
+    "text": "Penelope's Correction Joia (Nv 2)",
+    "raw": "Penelope's Correction Joia (Nv 2)"
+  },
+  {
+    "offset": 447315,
+    "length": 18,
+    "text": "(6) Joia de Karriv",
+    "raw": "(6) Joia de Karriv"
+  },
+  {
+    "offset": 447966,
+    "length": 31,
+    "text": "Penelope's Sparkle Crown (Nv 2)",
+    "raw": "Penelope's Sparkle Crown (Nv 2)"
+  },
+  {
+    "offset": 448155,
+    "length": 23,
+    "text": "Portal da Sala Monstros",
+    "raw": "Portal da Sala Monstros"
+  },
+  {
+    "offset": 449672,
+    "length": 20,
+    "text": "Gerente de Armaduras",
+    "raw": "Gerente de Armaduras"
+  },
+  {
+    "offset": 451144,
+    "length": 27,
+    "text": "Ring's Hand Crossbow (Nv 3)",
+    "raw": "Ring's Hand Crossbow (Nv 3)"
+  },
+  {
+    "offset": 452976,
+    "length": 27,
+    "text": "(8) Cutelo de Rynshi (Nv 3)",
+    "raw": "(8) Cutelo de Rynshi (Nv 3)"
+  },
+  {
+    "offset": 454981,
+    "length": 43,
+    "text": "Do you want em remove the previous binding?",
+    "raw": "Do you want em remove the previous binding?"
+  },
+  {
+    "offset": 457081,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 457665,
+    "length": 30,
+    "text": "(10) Coroa de Grimwold  (Nv 2)",
+    "raw": "(10) Coroa de Grimwold  (Nv 2)"
+  },
+  {
+    "offset": 457802,
+    "length": 32,
+    "text": "Find this item em upgrade again!",
+    "raw": "Find this item em upgrade again!"
+  },
+  {
+    "offset": 458837,
+    "length": 13,
+    "text": "Stick Dir Esq",
+    "raw": "Stick Dir Esq"
+  },
+  {
+    "offset": 459200,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 459504,
+    "length": 13,
+    "text": "Get em Safety",
+    "raw": "Get em Safety"
+  },
+  {
+    "offset": 459651,
+    "length": 59,
+    "text": "When leaving Vanish, you are invulnerable em damage for 1 s",
+    "raw": "When leaving Vanish, you are invulnerable em damage for 1 s"
+  },
+  {
+    "offset": 461323,
+    "length": 25,
+    "text": "(1) Coroa de Dahla (Nv 2)",
+    "raw": "(1) Coroa de Dahla (Nv 2)"
+  },
+  {
+    "offset": 461484,
+    "length": 61,
+    "text": "Recupera sua VIDA ao longo do tempo. Danos anularam o efeito.",
+    "raw": "Recupera sua VIDA ao longo do tempo. Danos anularam o efeito."
+  },
+  {
+    "offset": 461677,
+    "length": 52,
+    "text": "Damage Amplification aumenta em 20% per nearby enemy",
+    "raw": "Damage Amplification aumenta em 20% per nearby enemy"
+  },
+  {
+    "offset": 463039,
+    "length": 25,
+    "text": "Lightbringer Armor (Nv 1)",
+    "raw": "Lightbringer Armor (Nv 1)"
+  },
+  {
+    "offset": 463321,
+    "length": 19,
+    "text": "Damage Reflete Joia",
+    "raw": "Damage Reflete Joia"
+  },
+  {
+    "offset": 463498,
+    "length": 26,
+    "text": "Hover em inspect Inventory",
+    "raw": "Hover em inspect Inventory"
+  },
+  {
+    "offset": 465172,
+    "length": 41,
+    "text": "Level 3: Damage mitigation aumenta em 75%",
+    "raw": "Level 3: Damage mitigation aumenta em 75%"
+  },
+  {
+    "offset": 465613,
+    "length": 36,
+    "text": "Acquire em recieve an instant reward",
+    "raw": "Acquire em recieve an instant reward"
+  },
+  {
+    "offset": 466787,
+    "length": 26,
+    "text": "(3) Gancho de Edani (Nv 2)",
+    "raw": "(3) Gancho de Edani (Nv 2)"
+  },
+  {
+    "offset": 469815,
+    "length": 75,
+    "text": "Teleporte 1 aliado de equipe derrubado para sua posição e revive com 75HP.",
+    "raw": "Teleport a downed teammate to your position and Revive them with 75 health."
+  },
+  {
+    "offset": 470279,
+    "length": 26,
+    "text": "Find this item em upgrade!",
+    "raw": "Find this item em upgrade!"
+  },
+  {
+    "offset": 470351,
+    "length": 20,
+    "text": "Deixar o grupo atual",
+    "raw": "Leave match as party"
+  },
+  {
+    "offset": 470433,
+    "length": 54,
+    "text": "Any damage you would have taken is coverted em healing",
+    "raw": "Any damage you would have taken is coverted em healing"
+  },
+  {
+    "offset": 472214,
+    "length": 16,
+    "text": "(4) Lâmina Ravah",
+    "raw": "(4) Lâmina Ravah"
+  },
+  {
+    "offset": 473353,
+    "length": 45,
+    "text": "Recarga reduced by 30% (Wpns and Crowns only)",
+    "raw": "Recarga reduced by 30% (Wpns and Crowns only)"
+  },
+  {
+    "offset": 473442,
+    "length": 20,
+    "text": "Sair do time.",
+    "raw": "Party leaving match."
+  },
+  {
+    "offset": 473880,
+    "length": 25,
+    "text": "Shasur's Trap Joia (Nv 2)",
+    "raw": "Shasur's Trap Joia (Nv 2)"
+  },
+  {
+    "offset": 474617,
+    "length": 33,
+    "text": "Gateway em The Sanctuary of Stone",
+    "raw": "Gateway em The Sanctuary of Stone"
+  },
+  {
+    "offset": 475307,
+    "length": 22,
+    "text": "Duração aumenta em 8 s",
+    "raw": "Duração aumenta em 8 s"
+  },
+  {
+    "offset": 476362,
+    "length": 61,
+    "text": "Transform an item on the ground em an equivalent eternal item",
+    "raw": "Transform an item on the ground em an equivalent eternal item"
+  },
+  {
+    "offset": 476908,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 479160,
+    "length": 23,
+    "text": "Pillars last 2 s longer",
+    "raw": "Pillars last 2 s longer"
+  },
+  {
+    "offset": 480057,
+    "length": 25,
+    "text": "(7) Joia de Leodin (Nv 3)",
+    "raw": "(7) Joia de Leodin (Nv 3)"
+  },
+  {
+    "offset": 480134,
+    "length": 24,
+    "text": "(9) Olho de Vaton (Nv 2)",
+    "raw": "(9) Olho de Vaton (Nv 2)"
+  },
+  {
+    "offset": 480714,
+    "length": 25,
+    "text": "(2) Joia de Irenna (Nv 2)",
+    "raw": "(2) Joia de Irenna (Nv 2)"
+  },
+  {
+    "offset": 480805,
+    "length": 83,
+    "text": "Invoca um totem destrutível que cura Vida e Escudo em uma pequena área por 6s (100)",
+    "raw": "Invoca um totem destrutível que cura Vida e Escudo em uma pequena área por 6s (100)"
+  },
+  {
+    "offset": 481128,
+    "length": 28,
+    "text": "Gateway em Tombs of Nobility",
+    "raw": "Gateway em Tombs of Nobility"
+  },
+  {
+    "offset": 481395,
+    "length": 23,
+    "text": "Recarga Reduced em 12 s",
+    "raw": "Recarga Reduced em 12 s"
+  },
+  {
+    "offset": 481860,
+    "length": 31,
+    "text": "E10's Dark Matter Glove  (Nv 2)",
+    "raw": "E10's Dark Matter Glove  (Nv 2)"
+  },
+  {
+    "offset": 482088,
+    "length": 19,
+    "text": "(6) Coroa de Karriv",
+    "raw": "(6) Coroa de Karriv"
+  },
+  {
+    "offset": 483331,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 483395,
+    "length": 37,
+    "text": "Anti Dmg debuff aumenta em 3 s from 2",
+    "raw": "Anti Dmg debuff aumenta em 3 s from 2"
+  },
+  {
+    "offset": 483771,
+    "length": 29,
+    "text": "Portal em Monster Battle Area",
+    "raw": "Portal em Monster Battle Area"
+  },
+  {
+    "offset": 483858,
+    "length": 24,
+    "text": "(1) Faca de Dahla (Nv 2)",
+    "raw": "(1) Faca de Dahla (Nv 2)"
+  },
+  {
+    "offset": 484725,
+    "length": 27,
+    "text": "Portal em Theatre of Blades",
+    "raw": "Portal em Theatre of Blades"
+  },
+  {
+    "offset": 485453,
+    "length": 24,
+    "text": "(4) Joia de Ravah (Nv 2)",
+    "raw": "(4) Joia de Ravah (Nv 2)"
+  },
+  {
+    "offset": 486896,
+    "length": 22,
+    "text": "(1) Joia de Dahla Joia",
+    "raw": "(1) Joia de Dahla Joia"
+  },
+  {
+    "offset": 487215,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 489068,
+    "length": 30,
+    "text": "Odessa's Suffering Joia  Lvl 2",
+    "raw": "Odessa's Suffering Joia  Lvl 2"
+  },
+  {
+    "offset": 489372,
+    "length": 26,
+    "text": "Reset Bindings em Defaults",
+    "raw": "Reset Bindings em Defaults"
+  },
+  {
+    "offset": 489713,
+    "length": 28,
+    "text": "Maul's Charging Sword (Nv 4)",
+    "raw": "Maul's Charging Sword (Nv 4)"
+  },
+  {
+    "offset": 490899,
+    "length": 57,
+    "text": "Pushing an opponent into a wall with Unload stuns for 1 s",
+    "raw": "Pushing an opponent into a wall with Unload stuns for 1 s"
+  },
+  {
+    "offset": 492385,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 492633,
+    "length": 25,
+    "text": "Sss hits are 30% vampiric",
+    "raw": "Sss hits are 30% vampiric"
+  },
+  {
+    "offset": 493797,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 494013,
+    "length": 19,
+    "text": "Portal em The Bloom",
+    "raw": "Portal em The Bloom"
+  },
+  {
+    "offset": 494584,
+    "length": 56,
+    "text": "Uma rajada que atinge todos os alvos em seu caminho.",
+    "raw": "Fire a wave of force that hits every target in its path."
+  },
+  {
+    "offset": 495815,
+    "length": 21,
+    "text": "Recarga reduced em 15",
+    "raw": "Recarga reduced em 15"
+  },
+  {
+    "offset": 497485,
+    "length": 24,
+    "text": "(9) Joia de Vaton (Nv 2)",
+    "raw": "(9) Joia de Vaton (Nv 2)"
+  },
+  {
+    "offset": 498463,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 498535,
+    "length": 58,
+    "text": "The affected units are teathered em eachother or an object",
+    "raw": "The affected units are teathered em eachother or an object"
+  },
+  {
+    "offset": 498994,
+    "length": 26,
+    "text": "Eliminations reset recarga",
+    "raw": "Eliminations reset recarga"
+  },
+  {
+    "offset": 499865,
+    "length": 42,
+    "text": "Accept the call em enter a Challenge Rift?",
+    "raw": "Accept the call em enter a Challenge Rift?"
+  },
+  {
+    "offset": 501164,
+    "length": 22,
+    "text": "Shasur's Backlash Joia",
+    "raw": "Shasur's Backlash Joia"
+  },
+  {
+    "offset": 502007,
+    "length": 26,
+    "text": "(4) Coroa de Ravah  (Nv 2)",
+    "raw": "(4) Coroa de Ravah  (Nv 2)"
+  },
+  {
+    "offset": 502769,
+    "length": 40,
+    "text": "Regenerate 8 health per s when in combat",
+    "raw": "Regenerate 8 health per s when in combat"
+  },
+  {
+    "offset": 502937,
+    "length": 30,
+    "text": "Lightbringer's Nanobots (Nv 1)",
+    "raw": "Lightbringer's Nanobots (Nv 1)"
+  },
+  {
+    "offset": 503162,
+    "length": 12,
+    "text": "Pino de Cura",
+    "raw": "Pino de Cura"
+  },
+  {
+    "offset": 504792,
+    "length": 17,
+    "text": "(1) Faca de Dahla",
+    "raw": "(1) Faca de Dahla"
+  },
+  {
+    "offset": 505869,
+    "length": 26,
+    "text": "(7) Lança de Leodin (Nv 2)",
+    "raw": "(7) Lança de Leodin (Nv 2)"
+  },
+  {
+    "offset": 509142,
+    "length": 19,
+    "text": "Portal em The Bloom",
+    "raw": "Portal em The Bloom"
+  },
+  {
+    "offset": 509214,
+    "length": 26,
+    "text": "(1) Lâmina de Dahla (Nv 2)",
+    "raw": "(1) Lâmina de Dahla (Nv 2)"
+  },
+  {
+    "offset": 509646,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 512286,
+    "length": 25,
+    "text": "(2) Joia de Irenna (Nv 3)",
+    "raw": "(2) Joia de Irenna (Nv 3)"
+  },
+  {
+    "offset": 514183,
+    "length": 14,
+    "text": "Stick Esq Vert",
+    "raw": "Stick Esq Vert"
+  },
+  {
+    "offset": 515253,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 515908,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 517774,
+    "length": 23,
+    "text": "Portal em Rathan's Fall",
+    "raw": "Portal em Rathan's Fall"
+  },
+  {
+    "offset": 518441,
+    "length": 23,
+    "text": "Recarga reduced em 15 s",
+    "raw": "Recarga reduced em 15 s"
+  },
+  {
+    "offset": 519201,
+    "length": 32,
+    "text": "Portal em The Sanctuary of Stone",
+    "raw": "Portal em The Sanctuary of Stone"
+  },
+  {
+    "offset": 519662,
+    "length": 46,
+    "text": "Requires relaunching for change em take effect",
+    "raw": "Requires relaunching for change em take effect"
+  },
+  {
+    "offset": 520164,
+    "length": 17,
+    "text": "(4) Joia de Ravah",
+    "raw": "(4) Joia de Ravah"
+  },
+  {
+    "offset": 521617,
+    "length": 35,
+    "text": "Penelope's Porcelain Parasol (Nv 2)",
+    "raw": "Penelope's Porcelain Parasol (Nv 2)"
+  },
+  {
+    "offset": 522940,
+    "length": 13,
+    "text": "Tragédia Pt 6",
+    "raw": "Tragédia Pt 6"
+  },
+  {
+    "offset": 523712,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 526381,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 526990,
+    "length": 15,
+    "text": "IR PERSONALIZAR",
+    "raw": "GO TO CUSTOMIZE"
+  },
+  {
+    "offset": 527685,
+    "length": 18,
+    "text": "(2) Joia de Irenna",
+    "raw": "(2) Joia de Irenna"
+  },
+  {
+    "offset": 528365,
+    "length": 25,
+    "text": "(2) Maça de Irenna (Nv 3)",
+    "raw": "(2) Maça de Irenna (Nv 3)"
+  },
+  {
+    "offset": 530089,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 530732,
+    "length": 29,
+    "text": "Tsu'bo's Run Free Joia (Nv 2)",
+    "raw": "Tsu'bo's Run Free Joia (Nv 2)"
+  },
+  {
+    "offset": 531278,
+    "length": 24,
+    "text": "converts dmg em piercing",
+    "raw": "converts dmg em piercing"
+  },
+  {
+    "offset": 531529,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 531836,
+    "length": 43,
+    "text": "Reach of Divine Thrust aumenta when charged",
+    "raw": "Reach of Divine Thrust aumenta when charged"
+  },
+  {
+    "offset": 532355,
+    "length": 30,
+    "text": "(9) Joia de Vaton (TMP) (Nv 2)",
+    "raw": "(9) Joia de Vaton (TMP) (Nv 2)"
+  },
+  {
+    "offset": 533595,
+    "length": 27,
+    "text": "Stun duração aumenta em 1 s",
+    "raw": "Stun duração aumenta em 1 s"
+  },
+  {
+    "offset": 534151,
+    "length": 25,
+    "text": "Amuleto Proteção Maul Lv2",
+    "raw": "Amuleto Proteção Maul Lv2"
+  },
+  {
+    "offset": 534934,
+    "length": 44,
+    "text": "This key can be used em open Test Quest Door",
+    "raw": "This key can be used em open Test Quest Door"
+  },
+  {
+    "offset": 535069,
+    "length": 29,
+    "text": "Gateway em Forbidden Passages",
+    "raw": "Gateway em Forbidden Passages"
+  },
+  {
+    "offset": 535560,
+    "length": 40,
+    "text": "Zera o tempo de recargas de habilidades.",
+    "raw": "Zera o tempo de recargas de habilidades."
+  },
+  {
+    "offset": 536011,
+    "length": 37,
+    "text": "Use this key em open the locked door!",
+    "raw": "Use this key em open the locked door!"
+  },
+  {
+    "offset": 537491,
+    "length": 21,
+    "text": "Portal em Scriptorium",
+    "raw": "Portal em Scriptorium"
+  },
+  {
+    "offset": 537848,
+    "length": 26,
+    "text": "(8) Coroa de Rynshi (Nv 2)",
+    "raw": "(8) Coroa de Rynshi (Nv 2)"
+  },
+  {
+    "offset": 538121,
+    "length": 27,
+    "text": "(2) Espada de Irenna (Nv 2)",
+    "raw": "(2) Espada de Irenna (Nv 2)"
+  },
+  {
+    "offset": 538647,
+    "length": 27,
+    "text": "(5) Cajado de Hollow (Nv 2)",
+    "raw": "(5) Cajado de Hollow (Nv 2)"
+  },
+  {
+    "offset": 538984,
+    "length": 27,
+    "text": "Thorn's Barbed Sword (Nv 2)",
+    "raw": "Thorn's Barbed Sword (Nv 2)"
+  },
+  {
+    "offset": 540856,
+    "length": 42,
+    "text": "Accept the call em enter a Challenge Rift?",
+    "raw": "Accept the call em enter a Challenge Rift?"
+  },
+  {
+    "offset": 541182,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 542691,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 542887,
+    "length": 19,
+    "text": "(8) Coroa de Rynshi",
+    "raw": "(8) Coroa de Rynshi"
+  },
+  {
+    "offset": 542959,
+    "length": 20,
+    "text": "Damage Increase Joia",
+    "raw": "Damage Increase Joia"
+  },
+  {
+    "offset": 543183,
+    "length": 25,
+    "text": "(4) Besta de Ravah (Nv 2)",
+    "raw": "(4) Besta de Ravah (Nv 2)"
+  },
+  {
+    "offset": 543383,
+    "length": 17,
+    "text": "(3) Joia de Edani",
+    "raw": "(3) Joia de Edani"
+  },
+  {
+    "offset": 544315,
+    "length": 26,
+    "text": "(3) Garras de Edani (Nv 2)",
+    "raw": "(3) Garras de Edani (Nv 2)"
+  },
+  {
+    "offset": 545131,
+    "length": 27,
+    "text": "(2) Espada de Irenna (Nv 3)",
+    "raw": "(2) Espada de Irenna (Nv 3)"
+  },
+  {
+    "offset": 546310,
+    "length": 23,
+    "text": "Portal p/ Sala Monstros",
+    "raw": "Portal p/ Sala Monstros"
+  },
+  {
+    "offset": 546404,
+    "length": 18,
+    "text": "(2) Maça de Irenna",
+    "raw": "(2) Maça de Irenna"
+  },
+  {
+    "offset": 548293,
+    "length": 30,
+    "text": "Ring's Smoke Bomb Armor (Nv 3)",
+    "raw": "Ring's Smoke Bomb Armor (Nv 3)"
+  },
+  {
+    "offset": 548474,
+    "length": 22,
+    "text": "Duração aumenta em 5 s",
+    "raw": "Duração aumenta em 5 s"
+  },
+  {
+    "offset": 548683,
+    "length": 27,
+    "text": "(5) Cajado de Hollow (Nv 3)",
+    "raw": "(5) Cajado de Hollow (Nv 3)"
+  },
+  {
+    "offset": 549079,
+    "length": 28,
+    "text": "(7) Machado de Leodin (Nv 2)",
+    "raw": "(7) Machado de Leodin (Nv 2)"
+  },
+  {
+    "offset": 549868,
+    "length": 19,
+    "text": "(3) Garras de Edani",
+    "raw": "(3) Garras de Edani"
+  },
+  {
+    "offset": 550789,
+    "length": 27,
+    "text": "Item purchase is on recarga",
+    "raw": "Item purchase is on recarga"
+  },
+  {
+    "offset": 551312,
+    "length": 13,
+    "text": "Stick Dir Esq",
+    "raw": "Stick Dir Esq"
+  },
+  {
+    "offset": 551791,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 552467,
+    "length": 24,
+    "text": "(1) Joia de Dahla (Nv 2)",
+    "raw": "(1) Joia de Dahla (Nv 2)"
+  },
+  {
+    "offset": 552735,
+    "length": 25,
+    "text": "(8) Joia de Rynshi (Nv 2)",
+    "raw": "(8) Joia de Rynshi (Nv 2)"
+  },
+  {
+    "offset": 552925,
+    "length": 16,
+    "text": "E10 Sigil (Nv 2)",
+    "raw": "E10 Sigil (Nv 2)"
+  },
+  {
+    "offset": 553130,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 554205,
+    "length": 26,
+    "text": "(5) Coroa de Hollow (Nv 3)",
+    "raw": "(5) Coroa de Hollow (Nv 3)"
+  },
+  {
+    "offset": 555872,
+    "length": 36,
+    "text": "Acquire em recieve an instant reward",
+    "raw": "Acquire em recieve an instant reward"
+  },
+  {
+    "offset": 556765,
+    "length": 21,
+    "text": "Damage Reduction Joia",
+    "raw": "Damage Reduction Joia"
+  },
+  {
+    "offset": 557094,
+    "length": 25,
+    "text": "Shasur's Trap Joia (Nv 3)",
+    "raw": "Shasur's Trap Joia (Nv 3)"
+  },
+  {
+    "offset": 557462,
+    "length": 20,
+    "text": "(5) Cajado de Hollow",
+    "raw": "(5) Cajado de Hollow"
+  },
+  {
+    "offset": 558455,
+    "length": 26,
+    "text": "Penelope's Correction Joia",
+    "raw": "Penelope's Correction Joia"
+  },
+  {
+    "offset": 558519,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 558764,
+    "length": 25,
+    "text": "Portal em the Memory Rift",
+    "raw": "Portal em the Memory Rift"
+  },
+  {
+    "offset": 559153,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 559509,
+    "length": 15,
+    "text": "ARMAR AN ANCHOR",
+    "raw": "ARMAR AN ANCHOR"
+  },
+  {
+    "offset": 559920,
+    "length": 32,
+    "text": "Tsu'bo's Forefather Crown (Nv 3)",
+    "raw": "Tsu'bo's Forefather Crown (Nv 3)"
+  },
+  {
+    "offset": 560217,
+    "length": 26,
+    "text": "(6) Coroa de Karriv (Nv 3)",
+    "raw": "(6) Coroa de Karriv (Nv 3)"
+  },
+  {
+    "offset": 560402,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 560535,
+    "length": 25,
+    "text": "(5) Joia de Hollow (Nv 2)",
+    "raw": "(5) Joia de Hollow (Nv 2)"
+  },
+  {
+    "offset": 560613,
+    "length": 24,
+    "text": "Tornar-se imune a danos.",
+    "raw": "Tornar-se imune a danos."
+  },
+  {
+    "offset": 562361,
+    "length": 24,
+    "text": "(4) Joia de Ravah (Nv 3)",
+    "raw": "(4) Joia de Ravah (Nv 3)"
+  },
+  {
+    "offset": 562519,
+    "length": 27,
+    "text": "Thorn's Barbed Sword (Nv 4)",
+    "raw": "Thorn's Barbed Sword (Nv 4)"
+  },
+  {
+    "offset": 563022,
+    "length": 30,
+    "text": "Gateway em The Realm of Mahara",
+    "raw": "Gateway em The Realm of Mahara"
+  },
+  {
+    "offset": 563504,
+    "length": 14,
+    "text": "Stick Esq Vert",
+    "raw": "Stick Esq Vert"
+  },
+  {
+    "offset": 563891,
+    "length": 23,
+    "text": "Recarga reduced em 16 s",
+    "raw": "Recarga reduced em 16 s"
+  },
+  {
+    "offset": 564468,
+    "length": 14,
+    "text": "Stop Delay (s)",
+    "raw": "Stop Delay (s)"
+  },
+  {
+    "offset": 564736,
+    "length": 32,
+    "text": "Portal em The Sanctuary of Stone",
+    "raw": "Portal em The Sanctuary of Stone"
+  },
+  {
+    "offset": 564821,
+    "length": 21,
+    "text": "E11's Life Drain Joia",
+    "raw": "E11's Life Drain Joia"
+  },
+  {
+    "offset": 565374,
+    "length": 24,
+    "text": "Thorn's Life Joia (Nv 4)",
+    "raw": "Thorn's Life Joia (Nv 4)"
+  },
+  {
+    "offset": 567449,
+    "length": 26,
+    "text": "(7) Coroa de Leodin (Nv 3)",
+    "raw": "(7) Coroa de Leodin (Nv 3)"
+  },
+  {
+    "offset": 568087,
+    "length": 13,
+    "text": "Stick Dir Esq",
+    "raw": "Stick Dir Esq"
+  },
+  {
+    "offset": 568552,
+    "length": 25,
+    "text": "Sss hits are 20% vampiric",
+    "raw": "Sss hits are 20% vampiric"
+  },
+  {
+    "offset": 569007,
+    "length": 36,
+    "text": "Slow everyone in a 5m radius for 6 s",
+    "raw": "Slow everyone in a 5m radius for 6 s"
+  },
+  {
+    "offset": 570357,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 570818,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 571020,
+    "length": 38,
+    "text": "Climb your way em the top of the Tower",
+    "raw": "Climb your way em the top of the Tower"
+  },
+  {
+    "offset": 574399,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 574783,
+    "length": 19,
+    "text": "(1) Lâmina de Dahla",
+    "raw": "(1) Lâmina de Dahla"
+  },
+  {
+    "offset": 574839,
+    "length": 24,
+    "text": "Maul's Frozen Axe (Nv 3)",
+    "raw": "Maul's Frozen Axe (Nv 3)"
+  },
+  {
+    "offset": 575888,
+    "length": 24,
+    "text": "A partida será fechada.",
+    "raw": "Match will be shut down."
+  },
+  {
+    "offset": 577406,
+    "length": 13,
+    "text": "Sair da Fenda",
+    "raw": "Sair da Fenda"
+  },
+  {
+    "offset": 578125,
+    "length": 49,
+    "text": "Não pode convidar durante a procura ou em jogo.",
+    "raw": "You cannot invite while matchmaking or in a game."
+  },
+  {
+    "offset": 580930,
+    "length": 30,
+    "text": "(9) Joia de Vaton (TMP) (Nv 3)",
+    "raw": "(9) Joia de Vaton (TMP) (Nv 3)"
+  },
+  {
+    "offset": 581084,
+    "length": 37,
+    "text": "Upgrade em Light Armor lvl 1 (100 AE)",
+    "raw": "Upgrade em Light Armor lvl 1 (100 AE)"
+  },
+  {
+    "offset": 581314,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 581582,
+    "length": 48,
+    "text": "Are you sure you want em return em the Frontend?",
+    "raw": "Are you sure you want em return em the Frontend?"
+  },
+  {
+    "offset": 581714,
+    "length": 40,
+    "text": "Ember Toss lingers on the ground for 3 s",
+    "raw": "Ember Toss lingers on the ground for 3 s"
+  },
+  {
+    "offset": 581871,
+    "length": 25,
+    "text": "(8) Joia de Rynshi (Nv 3)",
+    "raw": "(8) Joia de Rynshi (Nv 3)"
+  },
+  {
+    "offset": 582965,
+    "length": 18,
+    "text": "Odessa's Joia Buff",
+    "raw": "Odessa's Joia Buff"
+  },
+  {
+    "offset": 583688,
+    "length": 74,
+    "text": "Boost your evades - your dashes cost one pip only, and go farther for 10 s",
+    "raw": "Boost your evades - your dashes cost one pip only, and go farther for 10 s"
+  },
+  {
+    "offset": 584690,
+    "length": 44,
+    "text": "This key can be used em enter Fecklar's Cell",
+    "raw": "This key can be used em enter Fecklar's Cell"
+  },
+  {
+    "offset": 584789,
+    "length": 15,
+    "text": "Combo 3 golpes.",
+    "raw": "Combo 3 golpes."
+  },
+  {
+    "offset": 584871,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 585524,
+    "length": 29,
+    "text": "Tsu'bo's Ripper Blades (Nv 2)",
+    "raw": "Tsu'bo's Ripper Blades (Nv 2)"
+  },
+  {
+    "offset": 585813,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 585893,
+    "length": 29,
+    "text": "(10) Anéis de Grimwold (Nv 3)",
+    "raw": "(10) Anéis de Grimwold (Nv 3)"
+  },
+  {
+    "offset": 586711,
+    "length": 19,
+    "text": "(7) Coroa de Leodin",
+    "raw": "(7) Coroa de Leodin"
+  },
+  {
+    "offset": 586804,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 587712,
+    "length": 30,
+    "text": "Portal em Sanctum of the Beast",
+    "raw": "Portal em Sanctum of the Beast"
+  },
+  {
+    "offset": 588052,
+    "length": 16,
+    "text": "E10 Sigil (Nv 2)",
+    "raw": "E10 Sigil (Nv 2)"
+  },
+  {
+    "offset": 588372,
+    "length": 29,
+    "text": "Segure para atacar com força!",
+    "raw": "Segure para atacar com força!"
+  },
+  {
+    "offset": 589909,
+    "length": 81,
+    "text": "Todas as armas vêm com um ataque regular e uma habilidade especial.",
+    "raw": "Weapons all come with a regular attack and a special ability that has a cooldown."
+  },
+  {
+    "offset": 590944,
+    "length": 95,
+    "text": "Quando você subir, todos colegas do time caídos serão revividos e subirão com a vida total.",
+    "raw": "When you ascend, any downed teammates will be revived and you will all ascend with full health."
+  },
+  {
+    "offset": 591067,
+    "length": 32,
+    "text": "Reach of Blistering Jabs aumenta",
+    "raw": "Reach of Blistering Jabs aumenta"
+  },
+  {
+    "offset": 592174,
+    "length": 29,
+    "text": "(6) Lanterna de Karriv (Nv 2)",
+    "raw": "(6) Lanterna de Karriv (Nv 2)"
+  },
+  {
+    "offset": 593214,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 594060,
+    "length": 25,
+    "text": "(4) Besta de Ravah (Nv 3)",
+    "raw": "(4) Besta de Ravah (Nv 3)"
+  },
+  {
+    "offset": 594584,
+    "length": 17,
+    "text": "(4) Joia de Ravah",
+    "raw": "(4) Joia de Ravah"
+  },
+  {
+    "offset": 595382,
+    "length": 26,
+    "text": "Eliminations reset recarga",
+    "raw": "Eliminations reset recarga"
+  },
+  {
+    "offset": 595509,
+    "length": 21,
+    "text": "Gateway em Key Towers",
+    "raw": "Gateway em Key Towers"
+  },
+  {
+    "offset": 595580,
+    "length": 31,
+    "text": "Penelope's Sparkle Crown (Nv 3)",
+    "raw": "Penelope's Sparkle Crown (Nv 3)"
+  },
+  {
+    "offset": 596962,
+    "length": 19,
+    "text": "(5) Coroa de Hollow",
+    "raw": "(5) Coroa de Hollow"
+  },
+  {
+    "offset": 598001,
+    "length": 19,
+    "text": "Shroud Dagger (Nv1)",
+    "raw": "Shroud Dagger (Nv1)"
+  },
+  {
+    "offset": 598055,
+    "length": 18,
+    "text": "(7) Joia de Leodin",
+    "raw": "(7) Joia de Leodin"
+  },
+  {
+    "offset": 599299,
+    "length": 21,
+    "text": "Joia de Leodin (Nv 2)",
+    "raw": "Joia de Leodin (Nv 2)"
+  },
+  {
+    "offset": 599371,
+    "length": 175,
+    "text": "Entrou [bind]TargetName[/bind] canal voz. Pressione [input map=Voice]ToggleVoiceFocus[/input] para trocar canal de voz. Segure [input map=Voice]ToggleMicrophone[/input] falar.",
+    "raw": "Joined [bind]TargetName[/bind] voice channel. Press [input map=Voice]ToggleVoiceFocus[/input] to switch voice channels. Hold [input map=Voice]ToggleMicrophone[/input] to talk."
+  },
+  {
+    "offset": 600180,
+    "length": 17,
+    "text": "(9) Olho de Vaton",
+    "raw": "(9) Olho de Vaton"
+  },
+  {
+    "offset": 600814,
+    "length": 28,
+    "text": "Gateway em Tombs of Nobility",
+    "raw": "Gateway em Tombs of Nobility"
+  },
+  {
+    "offset": 601560,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 601996,
+    "length": 36,
+    "text": "Ring's Blade of Teleportation (Nv 2)",
+    "raw": "Ring's Blade of Teleportation (Nv 2)"
+  },
+  {
+    "offset": 602805,
+    "length": 21,
+    "text": "Teleport em The Ruins",
+    "raw": "Teleport em The Ruins"
+  },
+  {
+    "offset": 603063,
+    "length": 31,
+    "text": "Teleport em Village of the Lost",
+    "raw": "Teleport em Village of the Lost"
+  },
+  {
+    "offset": 604329,
+    "length": 17,
+    "text": "Down em Reliquary",
+    "raw": "Down em Reliquary"
+  },
+  {
+    "offset": 604496,
+    "length": 63,
+    "text": "Static Turret detonates (30 damage) when destroyed or after 8 s",
+    "raw": "Static Turret detonates (30 damage) when destroyed or after 8 s"
+  },
+  {
+    "offset": 604840,
+    "length": 51,
+    "text": "Implacável: Reduz 50% de Dano com Pouca Vida (75HP)",
+    "raw": "Implacável: Reduz 50% de Dano com Pouca Vida (75HP)"
+  },
+  {
+    "offset": 605254,
+    "length": 26,
+    "text": "Teleport em Vertical Slice",
+    "raw": "Teleport em Vertical Slice"
+  },
+  {
+    "offset": 605665,
+    "length": 21,
+    "text": "E11's Life Drain Joia",
+    "raw": "E11's Life Drain Joia"
+  },
+  {
+    "offset": 605980,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 606242,
+    "length": 31,
+    "text": "E10's Dark Matter Glove  (Nv 3)",
+    "raw": "E10's Dark Matter Glove  (Nv 3)"
+  },
+  {
+    "offset": 606325,
+    "length": 22,
+    "text": "(10) Anéis de Grimwold",
+    "raw": "(10) Anéis de Grimwold"
+  },
+  {
+    "offset": 606890,
+    "length": 29,
+    "text": "(1) Joia de Dahla Joia (Nv 3)",
+    "raw": "(1) Joia de Dahla Joia (Nv 3)"
+  },
+  {
+    "offset": 607063,
+    "length": 10,
+    "text": "Culpa Pt 2",
+    "raw": "Culpa Pt 2"
+  },
+  {
+    "offset": 607244,
+    "length": 58,
+    "text": "Are you sure you want em reset these settings em defaults?",
+    "raw": "Are you sure you want em reset these settings em defaults?"
+  },
+  {
+    "offset": 608318,
+    "length": 23,
+    "text": "Portal Relíquia Mística",
+    "raw": "Portal Relíquia Mística"
+  },
+  {
+    "offset": 608841,
+    "length": 15,
+    "text": "Get em a Beacon",
+    "raw": "Get em a Beacon"
+  },
+  {
+    "offset": 608967,
+    "length": 28,
+    "text": "Lightbringer's Hammer (Nv 1)",
+    "raw": "Lightbringer's Hammer (Nv 1)"
+  },
+  {
+    "offset": 609047,
+    "length": 28,
+    "text": "Maul's Charging Sword (Nv 2)",
+    "raw": "Maul's Charging Sword (Nv 2)"
+  },
+  {
+    "offset": 610045,
+    "length": 24,
+    "text": "(5) Arm de Hollow (Nv 2)",
+    "raw": "(5) Arm de Hollow (Nv 2)"
+  },
+  {
+    "offset": 611262,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 612873,
+    "length": 25,
+    "text": "(1) Coroa de Dahla (Nv 3)",
+    "raw": "(1) Coroa de Dahla (Nv 3)"
+  },
+  {
+    "offset": 612948,
+    "length": 52,
+    "text": "Ataque rotativo para a frente que exausta seu alvo.",
+    "raw": "A forward spinning attack that exhausts your target."
+  },
+  {
+    "offset": 613700,
+    "length": 62,
+    "text": "Resolute: 15% Damage Reduction per nearby opponent (up em 45%)",
+    "raw": "Resolute: 15% Damage Reduction per nearby opponent (up em 45%)"
+  },
+  {
+    "offset": 614310,
+    "length": 13,
+    "text": "Sair da Fenda",
+    "raw": "Sair da Fenda"
+  },
+  {
+    "offset": 614586,
+    "length": 124,
+    "text": "Ruinous Downfall slow duração aumenta em 3 s                                                Shattering Sphere travels faster",
+    "raw": "Ruinous Downfall slow duração aumenta em 3 s                                                Shattering Sphere travels faster"
+  },
+  {
+    "offset": 615032,
+    "length": 27,
+    "text": "(8) Punhal de Rynshi (Nv 3)",
+    "raw": "(8) Punhal de Rynshi (Nv 3)"
+  },
+  {
+    "offset": 616017,
+    "length": 25,
+    "text": "Lightbringer Armor (Nv 1)",
+    "raw": "Lightbringer Armor (Nv 1)"
+  },
+  {
+    "offset": 616199,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 616759,
+    "length": 72,
+    "text": "A stationary destructible ward that heals Health and Fortitude up em 100",
+    "raw": "A stationary destructible ward that heals Health and Fortitude up em 100"
+  },
+  {
+    "offset": 618712,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 621155,
+    "length": 18,
+    "text": "(5) Joia de Hollow",
+    "raw": "(5) Joia de Hollow"
+  },
+  {
+    "offset": 621312,
+    "length": 20,
+    "text": "Gateway em The Lifts",
+    "raw": "Gateway em The Lifts"
+  },
+  {
+    "offset": 621555,
+    "length": 13,
+    "text": "Stick Dir Esq",
+    "raw": "Stick Dir Esq"
+  },
+  {
+    "offset": 622430,
+    "length": 65,
+    "text": "Marked opponent shares up em 100% of damage with nearby teammates",
+    "raw": "Marked opponent shares up em 100% of damage with nearby teammates"
+  },
+  {
+    "offset": 623001,
+    "length": 26,
+    "text": "(9) Cajado de Vaton (Nv 3)",
+    "raw": "(9) Cajado de Vaton (Nv 3)"
+  },
+  {
+    "offset": 623480,
+    "length": 25,
+    "text": "Recarga reduzida para 10s",
+    "raw": "Recarga reduzida para 10s"
+  },
+  {
+    "offset": 624050,
+    "length": 23,
+    "text": "Recarga reduced em 14 s",
+    "raw": "Recarga reduced em 14 s"
+  },
+  {
+    "offset": 626664,
+    "length": 25,
+    "text": "Sss hits are 20% vampiric",
+    "raw": "Sss hits are 20% vampiric"
+  },
+  {
+    "offset": 627457,
+    "length": 25,
+    "text": "Sss hits are 30% vampiric",
+    "raw": "Sss hits are 30% vampiric"
+  },
+  {
+    "offset": 628224,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 628610,
+    "length": 26,
+    "text": "(5) Coroa de Hollow (Nv 2)",
+    "raw": "(5) Coroa de Hollow (Nv 2)"
+  },
+  {
+    "offset": 630473,
+    "length": 33,
+    "text": "Forge's Chain Breaker Joia (Nv 2)",
+    "raw": "Forge's Chain Breaker Joia (Nv 2)"
+  },
+  {
+    "offset": 630948,
+    "length": 18,
+    "text": "Pá de Karriv(Nv 3)",
+    "raw": "Pá de Karriv(Nv 3)"
+  },
+  {
+    "offset": 632256,
+    "length": 25,
+    "text": "Portal em the Memory Rift",
+    "raw": "Portal em the Memory Rift"
+  },
+  {
+    "offset": 633768,
+    "length": 45,
+    "text": "Recarga reduced by 40% (Wpns and Crowns only)",
+    "raw": "Recarga reduced by 40% (Wpns and Crowns only)"
+  },
+  {
+    "offset": 634297,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 634617,
+    "length": 32,
+    "text": "Penelope's Looking Glass  (Nv 3)",
+    "raw": "Penelope's Looking Glass  (Nv 3)"
+  },
+  {
+    "offset": 634688,
+    "length": 25,
+    "text": "Amuleto Proteção Maul Lv2",
+    "raw": "Amuleto Proteção Maul Lv2"
+  },
+  {
+    "offset": 634948,
+    "length": 26,
+    "text": "E10's Cursed Stone  (Nv 2)",
+    "raw": "E10's Cursed Stone  (Nv 2)"
+  },
+  {
+    "offset": 635204,
+    "length": 31,
+    "text": "E10's Dark Matter Glove  (Nv 3)",
+    "raw": "E10's Dark Matter Glove  (Nv 3)"
+  },
+  {
+    "offset": 635317,
+    "length": 33,
+    "text": "Forge's Chain Breaker Joia (Nv 3)",
+    "raw": "Forge's Chain Breaker Joia (Nv 3)"
+  },
+  {
+    "offset": 636836,
+    "length": 13,
+    "text": "Reduz mt dano",
+    "raw": "Reduz mt dano"
+  },
+  {
+    "offset": 637727,
+    "length": 26,
+    "text": "(5) Coroa de Hollow (Nv 2)",
+    "raw": "(5) Coroa de Hollow (Nv 2)"
+  },
+  {
+    "offset": 637850,
+    "length": 32,
+    "text": "Shasur's Assassin's Crown (Nv 2)",
+    "raw": "Shasur's Assassin's Crown (Nv 2)"
+  },
+  {
+    "offset": 638396,
+    "length": 24,
+    "text": "(4) Joia de Ravah (Nv 3)",
+    "raw": "(4) Joia de Ravah (Nv 3)"
+  },
+  {
+    "offset": 639513,
+    "length": 27,
+    "text": "Thorn's Vanish Armor (Nv 4)",
+    "raw": "Thorn's Vanish Armor (Nv 4)"
+  },
+  {
+    "offset": 640473,
+    "length": 84,
+    "text": "Join our Discord server em get the latest news and tips, and interact with our devs!",
+    "raw": "Join our Discord server em get the latest news and tips, and interact with our devs!"
+  },
+  {
+    "offset": 641289,
+    "length": 29,
+    "text": "Shasur's Backlash Joia (Nv 2)",
+    "raw": "Shasur's Backlash Joia (Nv 2)"
+  },
+  {
+    "offset": 642214,
+    "length": 19,
+    "text": "(2) Coroa de Irenna",
+    "raw": "(2) Coroa de Irenna"
+  },
+  {
+    "offset": 642799,
+    "length": 17,
+    "text": "(9) Joia de Vaton",
+    "raw": "(9) Joia de Vaton"
+  },
+  {
+    "offset": 643228,
+    "length": 32,
+    "text": "Penelope's Looking Glass  (Nv 2)",
+    "raw": "Penelope's Looking Glass  (Nv 2)"
+  },
+  {
+    "offset": 643679,
+    "length": 16,
+    "text": "ARMAR AN EXECUTE",
+    "raw": "ARMAR AN EXECUTE"
+  },
+  {
+    "offset": 644289,
+    "length": 27,
+    "text": "Portal em Tombs of Nobility",
+    "raw": "Portal em Tombs of Nobility"
+  },
+  {
+    "offset": 645218,
+    "length": 29,
+    "text": "Tsu'bo's Ripper Blades (Nv 3)",
+    "raw": "Tsu'bo's Ripper Blades (Nv 3)"
+  },
+  {
+    "offset": 645528,
+    "length": 16,
+    "text": "Baú Armas Destr.",
+    "raw": "Baú Armas Destr."
+  },
+  {
+    "offset": 645593,
+    "length": 14,
+    "text": "Armar Weapon 1",
+    "raw": "Armar Weapon 1"
+  },
+  {
+    "offset": 645664,
+    "length": 24,
+    "text": "Maul's Frozen Axe (Nv 2)",
+    "raw": "Maul's Frozen Axe (Nv 2)"
+  },
+  {
+    "offset": 645819,
+    "length": 25,
+    "text": "(9) Coroa de Vaton (Nv 2)",
+    "raw": "(9) Coroa de Vaton (Nv 2)"
+  },
+  {
+    "offset": 646426,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 646624,
+    "length": 55,
+    "text": "Level 3: Regeneration aumenta + an in combat regen buff",
+    "raw": "Level 3: Regeneration aumenta + an in combat regen buff"
+  },
+  {
+    "offset": 647003,
+    "length": 27,
+    "text": "(4) Chakram de Ravah (Nv 2)",
+    "raw": "(4) Chakram de Ravah (Nv 2)"
+  },
+  {
+    "offset": 647851,
+    "length": 25,
+    "text": "(9) Coroa de Vaton (Nv 3)",
+    "raw": "(9) Coroa de Vaton (Nv 3)"
+  },
+  {
+    "offset": 648960,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 650101,
+    "length": 26,
+    "text": "(2) Coroa de Irenna (Nv 2)",
+    "raw": "(2) Coroa de Irenna (Nv 2)"
+  },
+  {
+    "offset": 650397,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 650656,
+    "length": 24,
+    "text": "(9) Joia de Vaton (Nv 3)",
+    "raw": "(9) Joia de Vaton (Nv 3)"
+  },
+  {
+    "offset": 650869,
+    "length": 23,
+    "text": "Portal da Sala Monstros",
+    "raw": "Portal da Sala Monstros"
+  },
+  {
+    "offset": 651349,
+    "length": 63,
+    "text": "After a successful lunge you are invulnerable em damage for 1 s",
+    "raw": "After a successful lunge you are invulnerable em damage for 1 s"
+  },
+  {
+    "offset": 652030,
+    "length": 27,
+    "text": "Thorn's Vanish Armor (Nv 2)",
+    "raw": "Thorn's Vanish Armor (Nv 2)"
+  },
+  {
+    "offset": 653169,
+    "length": 36,
+    "text": "Acquire em recieve an instant reward",
+    "raw": "Acquire em recieve an instant reward"
+  },
+  {
+    "offset": 653328,
+    "length": 40,
+    "text": "Corra para a frente e bate com um golpe.",
+    "raw": "Corra para a frente e bate com um golpe."
+  },
+  {
+    "offset": 654439,
+    "length": 13,
+    "text": "Sair da Fenda",
+    "raw": "Sair da Fenda"
+  },
+  {
+    "offset": 654848,
+    "length": 37,
+    "text": "Distant: Ranged damage aumenta by 20%",
+    "raw": "Distant: Ranged damage aumenta by 20%"
+  },
+  {
+    "offset": 658258,
+    "length": 27,
+    "text": "Auto Switch em Team Channel",
+    "raw": "Auto Switch em Team Channel"
+  },
+  {
+    "offset": 658714,
+    "length": 22,
+    "text": "Tsu'bo's Run Free Joia",
+    "raw": "Tsu'bo's Run Free Joia"
+  },
+  {
+    "offset": 659896,
+    "length": 21,
+    "text": "E11's Life Drain Joia",
+    "raw": "E11's Life Drain Joia"
+  },
+  {
+    "offset": 660460,
+    "length": 19,
+    "text": "(5) Coroa de Hollow",
+    "raw": "(5) Coroa de Hollow"
+  },
+  {
+    "offset": 661721,
+    "length": 29,
+    "text": "Ground Shark range is aumenta",
+    "raw": "Ground Shark range is aumenta"
+  },
+  {
+    "offset": 661787,
+    "length": 18,
+    "text": "Heal aumenta em 65",
+    "raw": "Heal aumenta em 65"
+  },
+  {
+    "offset": 661850,
+    "length": 21,
+    "text": "(7) Machado de Leodin",
+    "raw": "(7) Machado de Leodin"
+  },
+  {
+    "offset": 662097,
+    "length": 27,
+    "text": "Thorn's Barbed Sword (Nv 2)",
+    "raw": "Thorn's Barbed Sword (Nv 2)"
+  },
+  {
+    "offset": 662365,
+    "length": 30,
+    "text": "Portal em Sanctum of the Beast",
+    "raw": "Portal em Sanctum of the Beast"
+  },
+  {
+    "offset": 662496,
+    "length": 21,
+    "text": "Recarga reduced em 10",
+    "raw": "Recarga reduced em 10"
+  },
+  {
+    "offset": 662700,
+    "length": 23,
+    "text": "Portal Relíquia Mística",
+    "raw": "Portal Relíquia Mística"
+  },
+  {
+    "offset": 664517,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 664595,
+    "length": 17,
+    "text": "(5) Arm de Hollow",
+    "raw": "(5) Arm de Hollow"
+  },
+  {
+    "offset": 664860,
+    "length": 25,
+    "text": "Portal em the Memory Rift",
+    "raw": "Portal em the Memory Rift"
+  },
+  {
+    "offset": 665242,
+    "length": 34,
+    "text": "(10) Joia de Grimwold (TMP) (Nv 3)",
+    "raw": "(10) Joia de Grimwold (TMP) (Nv 3)"
+  },
+  {
+    "offset": 665322,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 665390,
+    "length": 26,
+    "text": "Portal Sala Disputa Time 1",
+    "raw": "Portal Sala Disputa Time 1"
+  },
+  {
+    "offset": 666427,
+    "length": 23,
+    "text": "Recarga reduced em 10 s",
+    "raw": "Recarga reduced em 10 s"
+  },
+  {
+    "offset": 667476,
+    "length": 21,
+    "text": "Portal em Royal Crypt",
+    "raw": "Portal em Royal Crypt"
+  },
+  {
+    "offset": 668746,
+    "length": 21,
+    "text": "Reduz o dano recebido",
+    "raw": "Reduz o dano recebido"
+  },
+  {
+    "offset": 668838,
+    "length": 29,
+    "text": "Portal em Enlightened Chamber",
+    "raw": "Portal em Enlightened Chamber"
+  },
+  {
+    "offset": 669438,
+    "length": 36,
+    "text": "Slow everyone in a 5m radius for 6 s",
+    "raw": "Slow everyone in a 5m radius for 6 s"
+  },
+  {
+    "offset": 671272,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 672717,
+    "length": 24,
+    "text": "Portal em The Understory",
+    "raw": "Portal em The Understory"
+  },
+  {
+    "offset": 673569,
+    "length": 17,
+    "text": "(1) Joia de Dahla",
+    "raw": "(1) Joia de Dahla"
+  },
+  {
+    "offset": 674115,
+    "length": 33,
+    "text": "Penelope's Correction Joia (Nv 3)",
+    "raw": "Penelope's Correction Joia (Nv 3)"
+  },
+  {
+    "offset": 674929,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 675274,
+    "length": 23,
+    "text": "Recarga reduced em 16 s",
+    "raw": "Recarga reduced em 16 s"
+  },
+  {
+    "offset": 676068,
+    "length": 46,
+    "text": "Level 3: Damage reduction aumenta by 5% -> 35%",
+    "raw": "Level 3: Damage reduction aumenta by 5% -> 35%"
+  },
+  {
+    "offset": 676709,
+    "length": 29,
+    "text": "Shasur's Fan of Blades (Nv 2)",
+    "raw": "Shasur's Fan of Blades (Nv 2)"
+  },
+  {
+    "offset": 676881,
+    "length": 45,
+    "text": "Recarga reduced by 20% (Wpns and Crowns only)",
+    "raw": "Recarga reduced by 20% (Wpns and Crowns only)"
+  },
+  {
+    "offset": 677572,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 678226,
+    "length": 27,
+    "text": "Tsu'bo's Boom-Chakas (Nv 2)",
+    "raw": "Tsu'bo's Boom-Chakas (Nv 2)"
+  },
+  {
+    "offset": 678634,
+    "length": 23,
+    "text": "Quebre Missão dos Tort.",
+    "raw": "Quebre Missão dos Tort."
+  },
+  {
+    "offset": 679800,
+    "length": 26,
+    "text": "(3) Gancho de Edani (Nv 3)",
+    "raw": "(3) Gancho de Edani (Nv 3)"
+  },
+  {
+    "offset": 679994,
+    "length": 30,
+    "text": "Thorn's Throwing Knives (Nv 2)",
+    "raw": "Thorn's Throwing Knives (Nv 2)"
+  },
+  {
+    "offset": 680352,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 680610,
+    "length": 91,
+    "text": "Danos causados ​​a você são convertidos em cura. Dura 3s e silencia suas habilidades.",
+    "raw": "Damage dealt to you is converted into healing. Lasts 3 seconds and Silences your abilities."
+  },
+  {
+    "offset": 681703,
+    "length": 29,
+    "text": "Maul's Protection Joia (Nv 3)",
+    "raw": "Maul's Protection Joia (Nv 3)"
+  },
+  {
+    "offset": 682081,
+    "length": 25,
+    "text": "(2) Maça de Irenna (Nv 2)",
+    "raw": "(2) Maça de Irenna (Nv 2)"
+  },
+  {
+    "offset": 683856,
+    "length": 32,
+    "text": "Find this item again em upgrade!",
+    "raw": "Find this item again em upgrade!"
+  },
+  {
+    "offset": 684260,
+    "length": 26,
+    "text": "(2) Coroa de Irenna (Nv 3)",
+    "raw": "(2) Coroa de Irenna (Nv 3)"
+  },
+  {
+    "offset": 685821,
+    "length": 43,
+    "text": "Regenerate 4 armor per s when out of combat",
+    "raw": "Regenerate 4 armor per s when out of combat"
+  },
+  {
+    "offset": 686517,
+    "length": 22,
+    "text": "Abre portal p/ memória",
+    "raw": "Abre portal p/ memória"
+  },
+  {
+    "offset": 686604,
+    "length": 21,
+    "text": "Gateway em The Stacks",
+    "raw": "Gateway em The Stacks"
+  },
+  {
+    "offset": 687059,
+    "length": 24,
+    "text": "(3) Joia de Edani (Nv 3)",
+    "raw": "(3) Joia de Edani (Nv 3)"
+  },
+  {
+    "offset": 687982,
+    "length": 39,
+    "text": "Are you sure you want em exit the Game?",
+    "raw": "Are you sure you want em exit the Game?"
+  },
+  {
+    "offset": 13149,
+    "text": "Atenção! Há um destróier por perto. Eles vão caçar você e são invulneráveis ​​a danos.",
+    "length": 86
+  },
+  {
+    "offset": 572531,
+    "text": "Visão X9",
+    "length": 8
+  },
+  {
+    "offset": 382265,
+    "text": "Loja",
+    "length": 4
+  },
+  {
+    "offset": 2588,
+    "text": "praticar",
+    "length": 8
+  },
+  {
+    "offset": 291106,
+    "text": "ativo",
+    "length": 5
+  },
+  {
+    "offset": 1455,
+    "text": "Invocar um quadro",
+    "length": 17
+  },
+  {
+    "offset": 3330,
+    "text": "Trancar porta",
+    "length": 13
+  },
+  {
+    "offset": 3397,
+    "text": "SEGURE ACENDA",
+    "length": 13
+  },
+  {
+    "offset": 26039,
+    "text": "Túmulo de nobreza",
+    "length": 17
+  },
+  {
+    "offset": 28860,
+    "text": "Lembre-se, floresta",
+    "length": 19
+  },
+  {
+    "offset": 39805,
+    "text": "Lembre-se, arquivista",
+    "length": 21
+  },
+  {
+    "offset": 46347,
+    "text": "EQUIPAR",
+    "length": 7
+  },
+  {
+    "offset": 57873,
+    "text": "REPORTAR BUG",
+    "length": 12
+  },
+  {
+    "offset": 583590,
+    "text": "Se você coletar um conjunto completo de eternos, poderá transformar, habilidade extra e vida cheia.",
+    "length": 99
+  },
+  {
+    "offset": 353629,
+    "text": "Escudo bloqueia dano. ataque enquanto bloqueia empurra inimigo.",
+    "length": 63
+  },
+  {
+    "offset": 9583,
+    "text": "deslize ao longo do chão. Essa habilidade não interrompe a corrida",
+    "length": 66
+  }
+]
